@@ -47,7 +47,7 @@ Mantén la tecla de activación y desliza con uno, dos o tres dedos habilitados 
 
 ## Gestos globales con tres y cuatro dedos
 
-Sin tecla de activación. Asigna deslizamientos y recorridos de ida y vuelta con tres dedos, además de toques, dobles toques y clics físicos con tres o cuatro dedos a atajos, teclas individuales, clics centrales u operaciones de ventana; la pulsación prolongada se reserva para cambiar de pantalla. Todas las acciones actúan sobre la ventana fijada bajo el puntero e incluyen un modo de práctica que previsualiza sin ejecutar.
+Sin tecla de activación. Asigna deslizamientos y recorridos de ida y vuelta con tres dedos, además de toques, dobles toques y clics físicos con tres o cuatro dedos a atajos, teclas individuales, clics centrales u operaciones de ventana; mantén tres dedos para elegir una ventana de la app bajo el puntero, o cuatro para moverla a otra pantalla. Todas las acciones actúan sobre la ventana fijada bajo el puntero e incluyen un modo de práctica que previsualiza sin ejecutar.
 
 Si hay conflicto con el deslizamiento, el arrastre o la consulta del sistema con tres dedos, TelunKey muestra solo las opciones activas y abre directamente la página correspondiente de Ajustes del Sistema, volviendo a comprobar al regresar sin modificar nada por su cuenta. Mientras persista el conflicto, los deslizamientos y la pulsación prolongada con tres dedos quedan inactivos, pero los toques y clics siguen disponibles.
 
@@ -55,7 +55,7 @@ Si hay conflicto con el deslizamiento, el arrastre o la consulta del sistema con
 
 ¿A la izquierda, derecha o arriba? Mantén pulsado para abrir un mapa fiel a la disposición de pantallas de macOS, desliza hacia la pantalla deseada y levanta los dedos para mover la ventana conservando su proporción.
 
-- Mantén pulsados cuatro dedos para elegir pantalla (los deslizamientos normales de cuatro dedos siguen en macOS); también funcionan tres dedos una vez configurados, o la tecla de activación mantenida con uno a tres dedos habilitados
+- Mantén pulsados cuatro dedos para elegir pantalla (los deslizamientos normales de cuatro dedos siguen en macOS); también puedes mantener la tecla de activación y usar el gesto habilitado de uno a tres dedos
 - Mueve la ventana al escritorio visible en la pantalla de destino; se excluyen las ventanas a pantalla completa y las pantallas con una app a pantalla completa
 - Puedes volver atrás antes de confirmar; levanta los dedos en la pantalla de origen o en un espacio vacío, suelta antes la tecla de activación o pulsa Esc para cancelar
 

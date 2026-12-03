@@ -47,7 +47,7 @@ Hold the trigger key and swipe with your enabled one-, two-, or three-finger ges
 
 ## Three- and four-finger global gestures
 
-No trigger key needed. Map three-finger swipes and return strokes, plus three- or four-finger taps, double taps, and physical clicks to shortcuts, single keys, middle clicks, or window operations; touch and hold is reserved for moving between displays. All actions target the window locked under the pointer, with a practice mode that previews without executing.
+No trigger key needed. Map three-finger swipes and return strokes, plus three- or four-finger taps, double taps, and physical clicks to shortcuts, single keys, middle clicks, or window operations; hold with three fingers to choose a window of the app under the pointer, or four to move the window to another display. All actions target the window locked under the pointer, with a practice mode that previews without executing.
 
 If a system three-finger swipe, drag, or Look Up gesture conflicts, TelunKey lists only the enabled items and links directly to the relevant System Settings page, rechecking automatically when you return without modifying System Settings on its own. Until resolved, three-finger swipes and touch-and-hold stay inactive while taps and clicks remain available.
 
@@ -55,7 +55,7 @@ If a system three-finger swipe, drag, or Look Up gesture conflicts, TelunKey lis
 
 Left, right, or above? Touch and hold to reveal a map that follows your macOS display arrangement, slide to the display you want, and lift to move the window while keeping its proportional placement.
 
-- Touch and hold with four fingers to choose a display (regular four-finger swipes stay with macOS); three fingers once ready, or a held trigger key with your enabled one to three fingers, also work
+- Touch and hold with four fingers to choose a display (regular four-finger swipes stay with macOS); you can also hold the trigger key and use your enabled one- to three-finger gesture
 - Moves the window to the desktop currently visible on the target display; full-screen windows and displays showing a full-screen app are excluded
 - Slide back anytime before confirming; lift on the source display or empty space, release the trigger key early, or press Esc to cancel
 

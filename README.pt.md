@@ -47,7 +47,7 @@ Segure a tecla de ativação e deslize com um, dois ou três dedos habilitados p
 
 ## Gestos globais com três e quatro dedos
 
-Sem tecla de ativação. Associe deslizes e movimentos de ida e volta com três dedos, bem como toques, duplos toques e cliques físicos com três ou quatro dedos a atalhos, teclas individuais, cliques do meio ou operações de janela; o toque prolongado é reservado à mudança de tela. Todas as ações atuam na janela fixada sob o cursor e contam com um modo de prática que apenas pré-visualiza sem executar.
+Sem tecla de ativação. Associe deslizes e movimentos de ida e volta com três dedos, bem como toques, duplos toques e cliques físicos com três ou quatro dedos a atalhos, teclas individuais, cliques do meio ou operações de janela; mantenha três dedos apoiados para escolher uma janela do app sob o cursor, ou quatro para movê-la para outra tela. Todas as ações atuam na janela fixada sob o cursor e contam com um modo de prática que apenas pré-visualiza sem executar.
 
 Se houver conflito com o deslize, o arrasto ou a pesquisa do sistema com três dedos, o TelunKey lista apenas os itens ativos e abre diretamente a página correspondente dos Ajustes do Sistema, verificando novamente ao voltar sem alterar nada por conta própria. Até que o conflito seja resolvido, os deslizes e o toque prolongado com três dedos ficam inativos, enquanto toques e cliques continuam disponíveis.
 
@@ -55,7 +55,7 @@ Se houver conflito com o deslize, o arrasto ou a pesquisa do sistema com três d
 
 À esquerda, à direita ou acima? Um toque prolongado abre um mapa fiel à disposição de telas do macOS; deslize até a tela desejada e levante os dedos para mover a janela mantendo sua proporção na área útil.
 
-- Mantenha quatro dedos apoiados para escolher a tela (os deslizes comuns de quatro dedos continuam no macOS); também funcionam três dedos após a configuração, ou a tecla de ativação pressionada com um a três dedos habilitados
+- Mantenha quatro dedos apoiados para escolher a tela (os deslizes comuns de quatro dedos continuam no macOS); você também pode segurar a tecla de ativação e usar o gesto habilitado de um a três dedos
 - Move a janela para a mesa visível na tela de destino; janelas em tela cheia e telas exibindo um app em tela cheia ficam de fora
 - Você pode voltar antes de confirmar; levante os dedos na tela de origem ou num espaço vazio, solte a tecla de ativação antes ou pressione Esc para cancelar
 

@@ -47,7 +47,7 @@ Halte die Auslösetaste und wische mit den aktivierten ein, zwei oder drei Finge
 
 ## Globale Gesten mit drei und vier Fingern
 
-Ohne Auslösetaste. Drei-Finger-Wisch- und Umkehrgesten sowie Tippen, Doppeltippen und physische Klicks mit drei oder vier Fingern lassen sich mit Tastenkürzeln, Einzeltasten, Mittelklicks oder Fensteraktionen belegen; langes Berühren ist für den Displaywechsel reserviert. Alle Aktionen wirken auf das unter dem Zeiger fixierte Fenster, ergänzt durch einen Übungsmodus zur Vorschau ohne Ausführung.
+Ohne Auslösetaste. Drei-Finger-Wisch- und Umkehrgesten sowie Tippen, Doppeltippen und physische Klicks mit drei oder vier Fingern lassen sich mit Tastenkürzeln, Einzeltasten, Mittelklicks oder Fensteraktionen belegen; mit drei Fingern halten öffnet die Fensterauswahl der App unter dem Zeiger, mit vier Fingern halten verschiebt das Fenster auf ein anderes Display. Alle Aktionen wirken auf das unter dem Zeiger fixierte Fenster, ergänzt durch einen Übungsmodus zur Vorschau ohne Ausführung.
 
 Bei Konflikten mit systemweiten Drei-Finger-Gesten zum Wischen, Bewegen oder Nachschlagen zeigt TelunKey nur die aktiven Optionen an, öffnet direkt die passende Seite der Systemeinstellungen und prüft bei der Rückkehr automatisch erneut, ohne selbst Systemeinstellungen zu ändern. Bis zur Lösung bleiben Drei-Finger-Wischen und langes Berühren inaktiv, während Tippen und Klicken verfügbar bleiben.
 
@@ -55,7 +55,7 @@ Bei Konflikten mit systemweiten Drei-Finger-Gesten zum Wischen, Bewegen oder Nac
 
 Links, rechts oder oben? Langes Berühren öffnet eine Karte entsprechend Ihrer macOS-Displayanordnung; gleiten Sie zum gewünschten Display und heben Sie die Finger an, um das Fenster proportional zum nutzbaren Bereich zu verschieben.
 
-- Mit vier Fingern lang berühren, um ein Display zu wählen (normales Vier-Finger-Wischen bleibt bei macOS); nach der Einrichtung funktionieren auch drei Finger oder die gehaltene Auslösetaste mit ein bis drei aktivierten Fingern
+- Mit vier Fingern lang berühren, um ein Display zu wählen (normales Vier-Finger-Wischen bleibt bei macOS); alternativ die Auslösetaste halten und die aktivierte Geste mit einem bis drei Fingern verwenden
 - Verschiebt das Fenster auf den aktuell sichtbaren Schreibtisch des Zieldisplays; Vollbildfenster und Displays mit einer Vollbild-App sind ausgeschlossen
 - Vor dem Bestätigen jederzeit zurückgleiten; Anheben auf dem Quelldisplay oder im Leerraum, vorzeitiges Loslassen der Auslösetaste oder Esc bricht ab
 
