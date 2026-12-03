@@ -45,9 +45,14 @@ Hold the trigger key and swipe with your enabled one-, two-, or three-finger ges
 
 <p align="center"><img src="./images/en/gestures.png" width="380" alt="Trigger gesture settings" /></p>
 
-## Three- and four-finger global gestures
+## Window selection and global gestures
 
-No trigger key needed. Map three-finger swipes and return strokes, plus three- or four-finger taps, double taps, and physical clicks to shortcuts, single keys, middle clicks, or window operations; hold with three fingers to choose a window of the app under the pointer, or four to move the window to another display. All actions target the window locked under the pointer, with a practice mode that previews without executing.
+No trigger key needed. Map three-finger swipes and return strokes, plus three- or four-finger taps, double taps, and physical clicks to shortcuts, single keys, middle clicks, or window operations; hold with three fingers to choose a window of the app under the pointer, or four to move the window to another display. Mapped window actions target the window locked under the pointer, with a practice mode that previews without executing.
+
+- **Two-finger hold to select a window (all apps)**
+- **Three-finger hold to select a window (current app)**
+
+The two-finger picker fits all windows on one screen when possible. If the previews would be too small, scroll with two fingers. Only the window list moves. Both gestures include windows across desktops and displays. With three fingers, you see only the app under the pointer. The most recently focused windows come first. A small dot follows your movement. Slide it to a card, pause, then lift to switch. While browsing, right-click anywhere to close the picker and stay in your current window. You can turn off two-finger window selection in Global Gestures. Scrolling and pinching with two fingers still work as usual. Both pickers use the same hold duration. If the window list is still loading, the panel shows a progress indicator.
 
 If a system three-finger swipe, drag, or Look Up gesture conflicts, TelunKey lists only the enabled items and links directly to the relevant System Settings page, rechecking automatically when you return without modifying System Settings on its own. Until resolved, three-finger swipes and touch-and-hold stay inactive while taps and clicks remain available.
 

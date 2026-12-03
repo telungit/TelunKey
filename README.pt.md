@@ -45,9 +45,14 @@ Segure a tecla de ativação e deslize com um, dois ou três dedos habilitados p
 
 <p align="center"><img src="./images/en/gestures.png" width="380" alt="Ajustes de gestos de gatilho" /></p>
 
-## Gestos globais com três e quatro dedos
+## Seleção de janelas e gestos globais
 
-Sem tecla de ativação. Associe deslizes e movimentos de ida e volta com três dedos, bem como toques, duplos toques e cliques físicos com três ou quatro dedos a atalhos, teclas individuais, cliques do meio ou operações de janela; mantenha três dedos apoiados para escolher uma janela do app sob o cursor, ou quatro para movê-la para outra tela. Todas as ações atuam na janela fixada sob o cursor e contam com um modo de prática que apenas pré-visualiza sem executar.
+Sem tecla de ativação. Associe deslizes e movimentos de ida e volta com três dedos, bem como toques, duplos toques e cliques físicos com três ou quatro dedos a atalhos, teclas individuais, cliques do meio ou operações de janela; mantenha três dedos apoiados para escolher uma janela do app sob o cursor, ou quatro para movê-la para outra tela. As operações de janela atuam na janela fixada sob o cursor e contam com um modo de prática que apenas pré-visualiza sem executar.
+
+- **Manter dois dedos para selecionar uma janela (todas as apps)**
+- **Manter três dedos para selecionar uma janela (app atual)**
+
+O seletor com dois dedos mostra todas as janelas num só ecrã sempre que possível. Se as pré-visualizações ficarem demasiado pequenas, deslize dois dedos para percorrer apenas a lista de janelas. Ambos os gestos incluem janelas de todas as secretárias e ecrãs. Com três dedos, só aparecem as janelas da app sob o ponteiro. As janelas que receberam o foco mais recentemente aparecem primeiro. Um pequeno ponto acompanha o movimento dos dedos. Deslize até um cartão, faça uma pausa e levante os dedos. Ao percorrer a lista, clique com o botão direito em qualquer ponto para fechar o seletor e continuar na janela atual. Pode desativar a seleção com dois dedos nas definições dos gestos globais. A deslocação e o zoom com dois dedos continuam a funcionar como habitualmente. Os dois seletores usam a mesma duração de toque. Se a lista de janelas ainda estiver a carregar, o painel mostra um indicador.
 
 Se houver conflito com o deslize, o arrasto ou a pesquisa do sistema com três dedos, o TelunKey lista apenas os itens ativos e abre diretamente a página correspondente dos Ajustes do Sistema, verificando novamente ao voltar sem alterar nada por conta própria. Até que o conflito seja resolvido, os deslizes e o toque prolongado com três dedos ficam inativos, enquanto toques e cliques continuam disponíveis.
 

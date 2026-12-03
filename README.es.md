@@ -45,9 +45,14 @@ Mantén la tecla de activación y desliza con uno, dos o tres dedos habilitados 
 
 <p align="center"><img src="./images/en/gestures.png" width="380" alt="Ajustes de gestos de activación" /></p>
 
-## Gestos globales con tres y cuatro dedos
+## Selección de ventanas y gestos globales
 
-Sin tecla de activación. Asigna deslizamientos y recorridos de ida y vuelta con tres dedos, además de toques, dobles toques y clics físicos con tres o cuatro dedos a atajos, teclas individuales, clics centrales u operaciones de ventana; mantén tres dedos para elegir una ventana de la app bajo el puntero, o cuatro para moverla a otra pantalla. Todas las acciones actúan sobre la ventana fijada bajo el puntero e incluyen un modo de práctica que previsualiza sin ejecutar.
+Sin tecla de activación. Asigna deslizamientos y recorridos de ida y vuelta con tres dedos, además de toques, dobles toques y clics físicos con tres o cuatro dedos a atajos, teclas individuales, clics centrales u operaciones de ventana; mantén tres dedos para elegir una ventana de la app bajo el puntero, o cuatro para moverla a otra pantalla. Las operaciones de ventana actúan sobre la ventana fijada bajo el puntero e incluyen un modo de práctica que previsualiza sin ejecutar.
+
+- **Mantener dos dedos para elegir ventana (todas las apps)**
+- **Mantener tres dedos para elegir ventana (app actual)**
+
+El selector con dos dedos muestra todas las ventanas en una sola pantalla si caben. Si las vistas previas quedarían demasiado pequeñas, desliza dos dedos para desplazar solo la lista de ventanas. Ambos gestos incluyen ventanas de todos los escritorios y pantallas. Con tres dedos solo ves las de la app bajo el puntero. Las ventanas que tuvieron el foco más recientemente aparecen primero. Un punto sigue el movimiento de tus dedos. Desliza hasta una tarjeta, haz una pausa y levanta los dedos. Mientras exploras, haz clic derecho en cualquier lugar para cerrar el selector y seguir en la ventana actual. Puedes desactivar la selección con dos dedos en Gestos globales. El desplazamiento y el zoom con dos dedos funcionan como siempre. Ambos selectores usan la misma duración de pulsación. Si aún se está cargando la lista de ventanas, el panel muestra un indicador.
 
 Si hay conflicto con el deslizamiento, el arrastre o la consulta del sistema con tres dedos, TelunKey muestra solo las opciones activas y abre directamente la página correspondiente de Ajustes del Sistema, volviendo a comprobar al regresar sin modificar nada por su cuenta. Mientras persista el conflicto, los deslizamientos y la pulsación prolongada con tres dedos quedan inactivos, pero los toques y clics siguen disponibles.
 

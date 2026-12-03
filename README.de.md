@@ -45,9 +45,14 @@ Halte die Auslösetaste und wische mit den aktivierten ein, zwei oder drei Finge
 
 <p align="center"><img src="./images/en/gestures.png" width="380" alt="Einstellungen für Auslösegesten" /></p>
 
-## Globale Gesten mit drei und vier Fingern
+## Fensterauswahl und globale Gesten
 
-Ohne Auslösetaste. Drei-Finger-Wisch- und Umkehrgesten sowie Tippen, Doppeltippen und physische Klicks mit drei oder vier Fingern lassen sich mit Tastenkürzeln, Einzeltasten, Mittelklicks oder Fensteraktionen belegen; mit drei Fingern halten öffnet die Fensterauswahl der App unter dem Zeiger, mit vier Fingern halten verschiebt das Fenster auf ein anderes Display. Alle Aktionen wirken auf das unter dem Zeiger fixierte Fenster, ergänzt durch einen Übungsmodus zur Vorschau ohne Ausführung.
+Ohne Auslösetaste. Drei-Finger-Wisch- und Umkehrgesten sowie Tippen, Doppeltippen und physische Klicks mit drei oder vier Fingern lassen sich mit Tastenkürzeln, Einzeltasten, Mittelklicks oder Fensteraktionen belegen; mit drei Fingern halten öffnet die Fensterauswahl der App unter dem Zeiger, mit vier Fingern halten verschiebt das Fenster auf ein anderes Display. Fensteraktionen wirken auf das unter dem Zeiger fixierte Fenster, ergänzt durch einen Übungsmodus zur Vorschau ohne Ausführung.
+
+- **Mit zwei Fingern halten und Fenster wählen (alle Apps)**
+- **Mit drei Fingern halten und Fenster wählen (aktuelle App)**
+
+Die Auswahl mit zwei Fingern zeigt möglichst alle Fenster auf einmal. Würden die Vorschauen zu klein, scrollst du mit zwei Fingern nur durch die Fensterliste. Beide Gesten zeigen Fenster aller Schreibtische und Displays. Mit drei Fingern erscheinen nur Fenster der App unter dem Zeiger. Zuletzt fokussierte Fenster stehen vorn. Ein kleiner Punkt folgt der Fingerbewegung. Zum Wechseln auf eine Karte gleiten, kurz innehalten und die Finger abheben. Beim Durchblättern schließt ein Rechtsklick die Auswahl. Das aktuelle Fenster bleibt aktiv. Die Fensterauswahl mit zwei Fingern lässt sich unter „Globale Gesten“ einzeln ausschalten. Scrollen und Zoomen mit zwei Fingern funktionieren wie gewohnt. Für beide Gesten gilt dieselbe Haltedauer. Wird die Fensterliste noch geladen, erscheint im Auswahlfenster eine Ladeanzeige.
 
 Bei Konflikten mit systemweiten Drei-Finger-Gesten zum Wischen, Bewegen oder Nachschlagen zeigt TelunKey nur die aktiven Optionen an, öffnet direkt die passende Seite der Systemeinstellungen und prüft bei der Rückkehr automatisch erneut, ohne selbst Systemeinstellungen zu ändern. Bis zur Lösung bleiben Drei-Finger-Wischen und langes Berühren inaktiv, während Tippen und Klicken verfügbar bleiben.
 

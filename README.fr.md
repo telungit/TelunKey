@@ -45,9 +45,14 @@ Maintenez la touche de déclenchement et balayez avec un, deux ou trois doigts a
 
 <p align="center"><img src="./images/en/gestures.png" width="380" alt="Réglages des gestes de déclenchement" /></p>
 
-## Gestes globaux à trois et quatre doigts
+## Sélection de fenêtres et gestes globaux
 
-Sans touche de déclenchement. Associez les balayages et allers-retours à trois doigts, ainsi que les touchers, doubles touchers et clics physiques à trois ou quatre doigts à des raccourcis, touches seules, clics du milieu ou opérations de fenêtre ; maintenez trois doigts pour choisir une fenêtre de l’app sous le pointeur, ou quatre pour déplacer la fenêtre vers un autre écran. Toutes les actions ciblent la fenêtre verrouillée sous le pointeur, avec un mode d’entraînement qui prévisualise sans exécuter.
+Sans touche de déclenchement. Associez les balayages et allers-retours à trois doigts, ainsi que les touchers, doubles touchers et clics physiques à trois ou quatre doigts à des raccourcis, touches seules, clics du milieu ou opérations de fenêtre ; maintenez trois doigts pour choisir une fenêtre de l’app sous le pointeur, ou quatre pour déplacer la fenêtre vers un autre écran. Les opérations de fenêtre ciblent la fenêtre verrouillée sous le pointeur, avec un mode d’entraînement qui prévisualise sans exécuter.
+
+- **Appui prolongé à deux doigts pour choisir une fenêtre (toutes les apps)**
+- **Appui prolongé à trois doigts pour choisir une fenêtre (app actuelle)**
+
+Avec deux doigts, toutes les fenêtres tiennent sur un écran si la place le permet. Si les aperçus deviennent trop petits, faites défiler la liste à deux doigts. Seule la liste des fenêtres défile. Les deux gestes couvrent tous les bureaux et écrans. Avec trois doigts, seules les fenêtres de l’app sous le pointeur apparaissent. Les fenêtres actives le plus récemment figurent en tête. Un petit point suit le mouvement des doigts. Glissez jusqu’à une vignette, marquez une pause et levez les doigts. Pendant le défilement, un clic droit suffit pour fermer le sélecteur et rester dans la fenêtre actuelle. Vous pouvez désactiver la sélection à deux doigts dans les réglages des gestes globaux. Le défilement et le zoom à deux doigts fonctionnent comme d’habitude. Les deux gestes ont la même durée d’appui. Si la liste des fenêtres est en cours de chargement, le panneau affiche un indicateur.
 
 En cas de conflit avec le balayage, le glissement ou la définition système à trois doigts, TelunKey liste uniquement les options actives et ouvre directement la page correspondante des Réglages Système, puis revérifie automatiquement à votre retour sans jamais modifier vos réglages lui-même. Tant que le conflit persiste, les balayages et l’appui prolongé à trois doigts restent inactifs, tandis que les touchers et clics demeurent disponibles.
 
