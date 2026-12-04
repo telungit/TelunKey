@@ -4,17 +4,21 @@
 
 # TelunKey
 
-キーボードから Mac のアプリや特定のウインドウに切り替えられます。別のデスクトップのウインドウも選べます。
+macOS のウインドウ切り替え · キーボードとトラックパッド
 
 [デモを試す](https://www.telunkey.shop/ja#demo) · [問題を報告](https://github.com/telungit/TelunKey/issues)
 
 </div>
 
-トラックパッドでウインドウを選択し、画面を分割したり、別のディスプレイに移動したりできます。グローバルジェスチャには、よく使うショートカットやウインドウ操作を割り当てられます。
+## 機能デモ
+
+- **[キーで切り替え](https://www.telunkey.shop/ja#demo)** — よく使うアプリにキーを割り当てると、起動やウインドウの切り替えができます。
+- **[長押しで選択](https://www.telunkey.shop/ja#feature-global)** — トラックパッドを長押しすると、すべてのアプリまたはポインタの下のアプリからウインドウを選べます。
+- **[画面間の移動](https://www.telunkey.shop/ja#feature-display)** — 配置図でディスプレイを選ぶと、ポインタの下にあるウインドウがその画面に移ります。
 
 ## インストール
 
-macOS 14 以降に対応しています。[DMG をダウンロード](https://github.com/telungit/TelunKey/releases/latest/download/TelunKey.dmg)するか、[Homebrew](https://brew.sh/) でインストールします。
+macOS 14 以降に対応しています。[Homebrew](https://brew.sh/) でインストールします。
 
 ```bash
 brew install --cask telungit/tap/telunkey
@@ -26,7 +30,15 @@ TelunKey のメニューバーパネルから「アクション工房」を開�
 
 トリガーキーを押しながら `F` を押します。Finder のウインドウが複数ある場合は、目的のサムネイルに表示されたキーを押します。
 
+## 画面と動画
+
+https://github.com/user-attachments/assets/bf6afeee-3813-410c-87db-9696f364cea7
+
+<img src="./images/en/hint.png" width="100%" alt="トリガーキーを押している間に割り当てを一覧表示するヒントメニュー" />
+
 ![各ウインドウの選択キーが表示された Finder のサムネイル](./images/en/picker.png)
+
+<p align="center"><img src="./images/en/gestures.png" width="380" alt="トリガージェスチャ設定" /></p>
 
 ---
 

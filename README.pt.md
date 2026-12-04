@@ -4,17 +4,21 @@
 
 # TelunKey
 
-Use o teclado para ir direto a um app do Mac ou a uma janela específica, mesmo em outra mesa.
+Troca de janelas no macOS · Teclado e trackpad
 
 [Experimentar a demonstração](https://www.telunkey.shop/pt#demo) · [Relatar um problema](https://github.com/telungit/TelunKey/issues)
 
 </div>
 
-Com o trackpad, você pode selecionar janelas, organizá-las lado a lado ou movê-las entre telas. Os gestos globais podem acionar os atalhos e as ações de janela que você escolher.
+## Demonstrações
+
+- **[Acesso pelo teclado](https://www.telunkey.shop/pt#demo)** — Atribua teclas a um app para abri-lo ou ir direto a uma das janelas dele.
+- **[Seleção por toque prolongado](https://www.telunkey.shop/pt#feature-global)** — Mantenha os dedos no trackpad para escolher uma janela de qualquer app ou apenas do app sob o ponteiro.
+- **[Mover entre telas](https://www.telunkey.shop/pt#feature-display)** — Escolha uma tela no mapa para mover até ela a janela sob o ponteiro.
 
 ## Instalação
 
-Requer macOS 14 ou posterior. [Baixe o DMG](https://github.com/telungit/TelunKey/releases/latest/download/TelunKey.dmg) ou instale com o [Homebrew](https://brew.sh/).
+Requer macOS 14 ou posterior. Instale com o [Homebrew](https://brew.sh/).
 
 ```bash
 brew install --cask telungit/tap/telunkey
@@ -26,7 +30,15 @@ Abra a Oficina de Ações no painel do TelunKey na barra de menus, selecione o F
 
 Segure a tecla de ativação e pressione `F`. Se houver várias janelas do Finder abertas, pressione a tecla indicada na miniatura da janela desejada.
 
+## Capturas de tela e vídeo
+
+https://github.com/user-attachments/assets/bf6afeee-3813-410c-87db-9696f364cea7
+
+<img src="./images/en/hint.png" width="100%" alt="Menu de dicas listando todas as atribuições enquanto a tecla de gatilho está pressionada" />
+
 ![Miniaturas das janelas do Finder com as respectivas teclas de seleção](./images/en/picker.png)
+
+<p align="center"><img src="./images/en/gestures.png" width="380" alt="Ajustes de gestos de gatilho" /></p>
 
 ---
 

@@ -4,17 +4,21 @@
 
 # TelunKey
 
-Ve desde el teclado a una app de tu Mac o a una ventana concreta, incluso si está en otro escritorio.
+Cambio de ventanas para macOS · Teclado y trackpad
 
 [Probar la demo](https://www.telunkey.shop/es#demo) · [Informar de un problema](https://github.com/telungit/TelunKey/issues)
 
 </div>
 
-Usa el trackpad para elegir ventanas, colocarlas en mosaico o moverlas entre pantallas. Puedes asignar atajos o acciones de ventana a los gestos globales.
+## Demos de las funciones
+
+- **[Acceso por teclado](https://www.telunkey.shop/es#demo)** — Asigna teclas a una app para abrirla o cambiar directamente a una de sus ventanas.
+- **[Selección por toque prolongado](https://www.telunkey.shop/es#feature-global)** — Mantén los dedos sobre el trackpad para elegir una ventana de cualquier app o solo de la que está bajo el puntero.
+- **[Mover entre pantallas](https://www.telunkey.shop/es#feature-display)** — Elige una pantalla en el mapa para enviar allí la ventana que está bajo el puntero.
 
 ## Instalación
 
-Requiere macOS 14 o posterior. [Descarga el DMG](https://github.com/telungit/TelunKey/releases/latest/download/TelunKey.dmg) o instala la app con [Homebrew](https://brew.sh/).
+Requiere macOS 14 o posterior. Instala TelunKey con [Homebrew](https://brew.sh/).
 
 ```bash
 brew install --cask telungit/tap/telunkey
@@ -26,7 +30,15 @@ Abre el Taller de acciones desde el panel de TelunKey en la barra de menús, sel
 
 Mantén pulsada la tecla de activación y pulsa `F`. Si hay varias ventanas de Finder abiertas, pulsa la tecla que aparece en la miniatura de la ventana que buscas.
 
+## Capturas y vídeo
+
+https://github.com/user-attachments/assets/bf6afeee-3813-410c-87db-9696f364cea7
+
+<img src="./images/en/hint.png" width="100%" alt="Menú de ayuda con todas las asignaciones al mantener la tecla de activación" />
+
 ![Miniaturas de ventanas de Finder con sus teclas de selección](./images/en/picker.png)
+
+<p align="center"><img src="./images/en/gestures.png" width="380" alt="Ajustes de gestos de activación" /></p>
 
 ---
 

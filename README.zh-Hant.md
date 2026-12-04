@@ -4,17 +4,21 @@
 
 # TelunKey
 
-用鍵盤直達 Mac 上的 App，也能選取其他桌面上的視窗。
+macOS 視窗切換 · 鍵盤與觸控式軌跡板
 
 [線上示範](https://www.telunkey.shop/zh-hant#demo) · [回報問題](https://github.com/telungit/TelunKey/issues)
 
 </div>
 
-用觸控式軌跡板選擇視窗、分割畫面，或將視窗移到另一部顯示器。全域手勢可綁定常用的快速鍵或視窗操作。
+## 功能示範
+
+- **[按鍵直達](https://www.telunkey.shop/zh-hant#demo)** — 為常用 App 綁定按鍵，直接開啟 App 或切換到它的視窗。
+- **[長觸選窗](https://www.telunkey.shop/zh-hant#feature-global)** — 長觸觸控式軌跡板，從所有 App 或指標下的 App 中選取目標視窗。
+- **[跨螢幕移窗](https://www.telunkey.shop/zh-hant#feature-display)** — 在顯示器地圖上選取螢幕，將指標下的視窗移過去。
 
 ## 安裝
 
-需要 macOS 14 或以上版本。可[下載 DMG](https://github.com/telungit/TelunKey/releases/latest/download/TelunKey.dmg)，也可使用 [Homebrew](https://brew.sh/) 安裝。
+需要 macOS 14 或以上版本，使用 [Homebrew](https://brew.sh/) 安裝。
 
 ```bash
 brew install --cask telungit/tap/telunkey
@@ -26,7 +30,15 @@ brew install --cask telungit/tap/telunkey
 
 按住觸發鍵，再按 `F`。如果有多個 Finder 視窗，再按目標縮圖上的鍵即可切換。
 
+## 介面與影片
+
+https://github.com/user-attachments/assets/bf6afeee-3813-410c-87db-9696f364cea7
+
+<img src="./images/zh/hint.png" width="100%" alt="按住觸發鍵後列出全部綁定的提示選單" />
+
 ![Finder 視窗縮圖，每個視窗都標有對應按鍵](./images/zh/picker.png)
+
+<p align="center"><img src="./images/zh/gestures.png" width="380" alt="觸發手勢設定頁" /></p>
 
 ---
 

@@ -4,17 +4,21 @@
 
 # TelunKey
 
-Переходите с клавиатуры к приложению на Mac или к нужному окну, даже если оно на другом рабочем столе.
+Переключение окон в macOS · Клавиатура и трекпад
 
 [Попробовать демо](https://www.telunkey.shop/ru#demo) · [Сообщить о проблеме](https://github.com/telungit/TelunKey/issues)
 
 </div>
 
-С трекпада можно выбирать окна, размещать их рядом и переносить между дисплеями. Глобальным жестам можно назначить свои сочетания клавиш и действия с окнами.
+## Демонстрации функций
+
+- **[Переход с клавиатуры](https://www.telunkey.shop/ru#demo)** — Назначьте приложению клавиши, чтобы открыть его или сразу перейти к одному из его окон.
+- **[Выбор окна долгим касанием](https://www.telunkey.shop/ru#feature-global)** — Удерживайте пальцы на трекпаде, чтобы выбрать окно среди всех приложений или только среди окон приложения под указателем.
+- **[Перенос между дисплеями](https://www.telunkey.shop/ru#feature-display)** — Выберите дисплей на схеме, и окно под указателем переместится на него.
 
 ## Установка
 
-Требуется macOS 14 или новее. [Скачайте DMG](https://github.com/telungit/TelunKey/releases/latest/download/TelunKey.dmg) или установите TelunKey через [Homebrew](https://brew.sh/).
+Требуется macOS 14 или новее. Установите TelunKey с помощью [Homebrew](https://brew.sh/).
 
 ```bash
 brew install --cask telungit/tap/telunkey
@@ -26,7 +30,15 @@ brew install --cask telungit/tap/telunkey
 
 Удерживая клавишу активации, нажмите `F`. Если открыто несколько окон Finder, нажмите клавишу на миниатюре нужного окна.
 
+## Снимки экрана и видео
+
+https://github.com/user-attachments/assets/bf6afeee-3813-410c-87db-9696f364cea7
+
+<img src="./images/en/hint.png" width="100%" alt="Меню подсказок со всеми назначениями при удержании триггерной клавиши" />
+
 ![Миниатюры окон Finder с клавишами выбора](./images/en/picker.png)
+
+<p align="center"><img src="./images/en/gestures.png" width="380" alt="Настройки триггерных жестов" /></p>
 
 ---
 

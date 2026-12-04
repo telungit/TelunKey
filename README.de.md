@@ -4,17 +4,21 @@
 
 # TelunKey
 
-Wechseln Sie per Tastatur zu einer Mac-App oder einem bestimmten Fenster, auch auf einem anderen Schreibtisch.
+Fensterwechsel für macOS · Tastatur und Trackpad
 
 [Demo ausprobieren](https://www.telunkey.shop/de#demo) · [Problem melden](https://github.com/telungit/TelunKey/issues)
 
 </div>
 
-Mit dem Trackpad wählen Sie Fenster aus, ordnen sie nebeneinander an oder verschieben sie auf ein anderes Display. Globale Gesten lassen sich mit eigenen Tastenkürzeln und Fensteraktionen belegen.
+## Funktionen ausprobieren
+
+- **[Zugriff per Tastatur](https://www.telunkey.shop/de#demo)** — Belegen Sie eine App mit Tasten, um sie zu öffnen oder direkt zu einem ihrer Fenster zu wechseln.
+- **[Fenster durch Berühren auswählen](https://www.telunkey.shop/de#feature-global)** — Lassen Sie die Finger auf dem Trackpad liegen und wählen Sie ein Fenster aus allen Apps oder nur aus der App unter dem Zeiger.
+- **[Fenster auf ein anderes Display bewegen](https://www.telunkey.shop/de#feature-display)** — Wählen Sie ein Display in der Übersicht, um das Fenster unter dem Zeiger dorthin zu verschieben.
 
 ## Installation
 
-Erfordert macOS 14 oder neuer. [DMG herunterladen](https://github.com/telungit/TelunKey/releases/latest/download/TelunKey.dmg) oder TelunKey mit [Homebrew](https://brew.sh/) installieren.
+Erfordert macOS 14 oder neuer. Installieren Sie TelunKey mit [Homebrew](https://brew.sh/).
 
 ```bash
 brew install --cask telungit/tap/telunkey
@@ -26,7 +30,15 @@ brew install --cask telungit/tap/telunkey
 
 Halten Sie die Auslösetaste gedrückt und drücken Sie `F`. Sind mehrere Finder-Fenster geöffnet, drücken Sie die Taste auf dem Vorschaubild des gewünschten Fensters.
 
+## Bildschirmfotos und Video
+
+https://github.com/user-attachments/assets/bf6afeee-3813-410c-87db-9696f364cea7
+
+<img src="./images/en/hint.png" width="100%" alt="Hinweismenü mit allen Zuweisungen bei gehaltener Auslösetaste" />
+
 ![Finder-Fenster in der Vorschau mit der jeweiligen Auswahltaste](./images/en/picker.png)
+
+<p align="center"><img src="./images/en/gestures.png" width="380" alt="Einstellungen für Auslösegesten" /></p>
 
 ---
 

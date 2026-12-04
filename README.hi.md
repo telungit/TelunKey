@@ -4,17 +4,21 @@
 
 # TelunKey
 
-कीबोर्ड से अपने Mac के किसी ऐप या किसी खास विंडो पर जाएँ, भले ही वह दूसरे डेस्कटॉप पर हो।
+macOS के लिए विंडो स्विचिंग · कीबोर्ड और ट्रैकपैड
 
 [डेमो आज़माएँ](https://www.telunkey.shop/hi#demo) · [समस्या की रिपोर्ट करें](https://github.com/telungit/TelunKey/issues)
 
 </div>
 
-ट्रैकपैड से विंडो चुनें, उन्हें अगल-बगल रखें या दूसरे डिस्प्ले पर ले जाएँ। ग्लोबल जेस्चर को अपनी पसंद के शॉर्टकट या विंडो की कार्रवाइयों से जोड़ सकते हैं।
+## फ़ीचर डेमो
+
+- **[कीबोर्ड से सीधा ऐक्सेस](https://www.telunkey.shop/hi#demo)** — ऐप को कुंजियाँ असाइन करके उसे खोलें या सीधे उसकी किसी विंडो पर जाएँ।
+- **[उँगलियाँ टिकाकर विंडो चुनें](https://www.telunkey.shop/hi#feature-global)** — ट्रैकपैड पर उँगलियाँ टिकाकर सभी ऐप की विंडो में से या सिर्फ़ पॉइंटर के नीचे वाले ऐप की विंडो में से चुनें।
+- **[डिस्प्ले के बीच विंडो ले जाएँ](https://www.telunkey.shop/hi#feature-display)** — नक्शे पर डिस्प्ले चुनें और पॉइंटर के नीचे की विंडो वहाँ भेजें।
 
 ## इंस्टॉल करें
 
-macOS 14 या बाद का संस्करण चाहिए। [DMG डाउनलोड करें](https://github.com/telungit/TelunKey/releases/latest/download/TelunKey.dmg) या [Homebrew](https://brew.sh/) से इंस्टॉल करें।
+macOS 14 या बाद का संस्करण चाहिए। [Homebrew](https://brew.sh/) से इंस्टॉल करें।
 
 ```bash
 brew install --cask telungit/tap/telunkey
@@ -26,7 +30,15 @@ brew install --cask telungit/tap/telunkey
 
 ट्रिगर कुंजी दबाए रखकर `F` दबाएँ। अगर Finder की कई विंडो खुली हैं, तो जिस विंडो पर जाना है उसके थंबनेल पर दिखाई गई कुंजी दबाएँ।
 
+## स्क्रीनशॉट और वीडियो
+
+https://github.com/user-attachments/assets/bf6afeee-3813-410c-87db-9696f364cea7
+
+<img src="./images/en/hint.png" width="100%" alt="ट्रिगर कुंजी दबाए रखने पर सभी बाइंडिंग दिखाने वाला संकेत मेनू" />
+
 ![Finder की विंडो के थंबनेल, हर एक पर उसे चुनने की कुंजी](./images/en/picker.png)
+
+<p align="center"><img src="./images/en/gestures.png" width="380" alt="ट्रिगर जेस्चर सेटिंग्स" /></p>
 
 ---
 

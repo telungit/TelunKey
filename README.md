@@ -4,17 +4,21 @@
 
 # TelunKey
 
-用键盘切换 Mac 上的应用，也能直达其他桌面上的指定窗口。
+macOS 窗口切换 · 键盘与触控板
 
 [在线演示](https://www.telunkey.shop/zh#demo) · [反馈问题](https://github.com/telungit/TelunKey/issues)
 
 </div>
 
-用触控板选窗、分屏或把窗口移到另一台显示器。全局手势可绑定到常用的快捷键或窗口操作。
+## 功能演示
+
+- **[按键直达](https://www.telunkey.shop/zh#demo)** — 给常用应用绑定按键，直接打开应用或切到它的窗口。
+- **[长触选窗](https://www.telunkey.shop/zh#feature-global)** — 长触触控板，从所有应用或指针下的应用中选出目标窗口。
+- **[跨屏移窗](https://www.telunkey.shop/zh#feature-display)** — 在显示器地图上选一块屏幕，把当前指针下的窗口移过去。
 
 ## 安装
 
-需要 macOS 14 或更高版本。可[下载 DMG](https://github.com/telungit/TelunKey/releases/latest/download/TelunKey.dmg)，也可用 [Homebrew](https://brew.sh/) 安装。
+需要 macOS 14 或更高版本，使用 [Homebrew](https://brew.sh/) 安装。
 
 ```bash
 brew install --cask telungit/tap/telunkey
@@ -26,7 +30,15 @@ brew install --cask telungit/tap/telunkey
 
 按住触发键，再按 `F`。如果有多个 Finder 窗口，再按目标缩略图上的键即可切换。
 
+## 界面与视频
+
+https://github.com/user-attachments/assets/bf6afeee-3813-410c-87db-9696f364cea7
+
+<img src="./images/zh/hint.png" width="100%" alt="按住触发键后列出全部绑定的提示菜单" />
+
 ![Finder 的窗口缩略图，每扇窗口都标有对应按键](./images/zh/picker.png)
+
+<p align="center"><img src="./images/zh/gestures.png" width="380" alt="触发手势设置页" /></p>
 
 ---
 

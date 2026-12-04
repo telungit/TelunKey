@@ -4,7 +4,7 @@
 
 # TelunKey
 
-انتقل بلوحة المفاتيح إلى تطبيق على جهاز Mac أو إلى نافذة بعينها، حتى لو كانت على سطح مكتب آخر.
+تبديل النوافذ في macOS · لوحة المفاتيح ولوحة التعقب
 
 [جرّب العرض التفاعلي](https://www.telunkey.shop/ar#demo) · [أبلغ عن مشكلة](https://github.com/telungit/TelunKey/issues)
 
@@ -12,11 +12,15 @@
 
 <div dir="rtl">
 
-استخدم لوحة التعقب لاختيار النوافذ أو ترتيبها جنبًا إلى جنب أو نقلها بين الشاشات. ويمكنك ربط الإيماءات العامة باختصاراتك أو بإجراءات النوافذ التي تختارها.
+## عروض الميزات
+
+- **[الوصول بلوحة المفاتيح](https://www.telunkey.shop/ar#demo)** — عيّن مفاتيح للتطبيق لتفتحه أو تنتقل مباشرة إلى إحدى نوافذه.
+- **[اختيار نافذة باللمس المطوّل](https://www.telunkey.shop/ar#feature-global)** — أبقِ أصابعك على لوحة التعقب لتختار نافذة من جميع التطبيقات أو من التطبيق تحت المؤشر وحده.
+- **[نقل نافذة بين الشاشات](https://www.telunkey.shop/ar#feature-display)** — اختر شاشة من الخريطة لنقل النافذة الموجودة تحت المؤشر إليها.
 
 ## التثبيت
 
-يتطلب macOS 14 أو أحدث. [نزّل ملف DMG](https://github.com/telungit/TelunKey/releases/latest/download/TelunKey.dmg) أو ثبّت التطبيق باستخدام [Homebrew](https://brew.sh/).
+يتطلب macOS 14 أو أحدث. ثبّت TelunKey باستخدام [Homebrew](https://brew.sh/).
 
 </div>
 
@@ -32,7 +36,15 @@ brew install --cask telungit/tap/telunkey
 
 أبقِ مفتاح التفعيل مضغوطًا واضغط على `F`. إذا كانت عدة نوافذ من Finder مفتوحة، فاضغط على المفتاح الظاهر على صورة النافذة المطلوبة.
 
+## لقطات الشاشة والفيديو
+
+https://github.com/user-attachments/assets/bf6afeee-3813-410c-87db-9696f364cea7
+
+<img src="./images/en/hint.png" width="100%" alt="قائمة التلميحات تعرض جميع الاختصارات أثناء الضغط على مفتاح التفعيل" />
+
 ![صور مصغّرة لنوافذ Finder يظهر على كل منها مفتاح اختيارها](./images/en/picker.png)
+
+<p align="center"><img src="./images/en/gestures.png" width="380" alt="إعدادات إيماءات التشغيل" /></p>
 
 </div>
 

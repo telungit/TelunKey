@@ -4,17 +4,21 @@
 
 # TelunKey
 
-키보드로 Mac의 앱이나 원하는 창으로 바로 이동하세요. 다른 데스크탑에 있는 창도 선택할 수 있습니다.
+macOS 윈도우 전환 · 키보드와 트랙패드
 
 [데모 체험](https://www.telunkey.shop/ko#demo) · [문제 신고](https://github.com/telungit/TelunKey/issues)
 
 </div>
 
-트랙패드로 창을 선택하고 화면을 분할하거나 창을 다른 디스플레이로 옮길 수 있습니다. 전역 제스처에는 자주 쓰는 단축키나 창 동작을 지정하세요.
+## 기능 데모
+
+- **[키로 바로 이동](https://www.telunkey.shop/ko#demo)** — 자주 쓰는 앱에 키를 지정해 앱을 열거나 원하는 창으로 바로 전환하세요.
+- **[길게 터치해 창 선택](https://www.telunkey.shop/ko#feature-global)** — 트랙패드를 길게 터치하면 모든 앱 또는 포인터 아래 앱의 창 중에서 선택할 수 있습니다.
+- **[디스플레이 간 이동](https://www.telunkey.shop/ko#feature-display)** — 지도에서 디스플레이를 선택하면 포인터 아래의 창이 해당 화면으로 이동합니다.
 
 ## 설치
 
-macOS 14 이상이 필요합니다. [DMG를 다운로드](https://github.com/telungit/TelunKey/releases/latest/download/TelunKey.dmg)하거나 [Homebrew](https://brew.sh/)로 설치하세요.
+macOS 14 이상이 필요합니다. [Homebrew](https://brew.sh/)로 설치하세요.
 
 ```bash
 brew install --cask telungit/tap/telunkey
@@ -26,7 +30,15 @@ TelunKey 메뉴 막대 패널에서 ‘동작 스튜디오’를 열고 Finder�
 
 트리거 키를 누른 채 `F`를 누르세요. Finder 창이 여러 개 열려 있으면 원하는 창의 미리보기에 표시된 키를 누르세요.
 
+## 화면과 동영상
+
+https://github.com/user-attachments/assets/bf6afeee-3813-410c-87db-9696f364cea7
+
+<img src="./images/en/hint.png" width="100%" alt="트리거 키를 누르고 있을 때 모든 할당을 보여 주는 힌트 메뉴" />
+
 ![각 창의 선택 키가 표시된 Finder 미리보기](./images/en/picker.png)
+
+<p align="center"><img src="./images/en/gestures.png" width="380" alt="트리거 제스처 설정" /></p>
 
 ---
 
