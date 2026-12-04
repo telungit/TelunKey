@@ -47,22 +47,22 @@ Mantén la tecla de activación y desliza con uno, dos o tres dedos habilitados 
 
 ## Selección de ventanas y gestos globales
 
-Asigna atajos o acciones de ventana a los deslizamientos y movimientos de ida y vuelta con tres dedos. Pruébalos en el modo de práctica.
-
-- **Mantén tres dedos para elegir una ventana (todas las apps)**
-- **Mantén cuatro dedos para elegir una ventana (app actual)**
+Deja tres dedos sobre el trackpad para ver ventanas de todos los escritorios y pantallas. Para ver solo las de una app, apunta a una de sus ventanas y mantén cuatro dedos en el trackpad.
 
 Desliza hasta una ventana y levanta los dedos para cambiar a ella. Levántalos sobre un espacio vacío para cancelar.
 
-Presiona el trackpad con tres dedos para abrir el mapa de pantallas y haz clic en la pantalla de destino para mover allí la ventana resaltada.
+Asigna atajos o acciones de ventana a los deslizamientos y movimientos de ida y vuelta con tres dedos. Pruébalos en el modo de práctica.
 
-Si hay conflicto con el deslizamiento, el arrastre o la consulta del sistema con tres dedos, TelunKey muestra solo las opciones activas y abre directamente la página correspondiente de Ajustes del Sistema, volviendo a comprobar al regresar sin modificar nada por su cuenta. Mientras persista el conflicto, los deslizamientos y la pulsación prolongada con tres dedos quedan inactivos, pero los toques y clics siguen disponibles.
+Desliza tres dedos a la izquierda y vuelve a la derecha, o al revés. En una instalación nueva ambos gestos envían ⌘R para recargar la página en el navegador.
 
-## Mantén pulsado para cambiar de pantalla
+Si un gesto de deslizamiento o arrastre con tres dedos de macOS interfiere, sigue el enlace al ajuste correspondiente. TelunKey lo comprueba de nuevo al volver. Los toques y clics siguen disponibles. Los conflictos con el toque para consultar se indican por separado.
 
-¿A la izquierda, derecha o arriba? Mantén pulsado para abrir un mapa fiel a la disposición de pantallas de macOS, desliza hacia la pantalla deseada y levanta los dedos para mover la ventana conservando su proporción.
+## Envía la ventana a otra pantalla
 
-- Mantén pulsada la tecla de activación y mantén el contacto con uno, dos o tres dedos según los gestos habilitados
+Apunta a la ventana y presiona el trackpad con tres dedos. Cuando se resalte el contorno, suelta y haz clic en la pantalla de destino en el mapa. Esc cancela la operación.
+
+También puedes mantener la tecla de activación y dejar uno, dos o tres dedos sobre el trackpad según tu configuración. Desliza hasta la pantalla de destino y levanta los dedos para confirmar. La ventana conserva su posición relativa en el área disponible.
+
 - Mueve la ventana al escritorio visible en la pantalla de destino; se excluyen las ventanas a pantalla completa y las pantallas con una app a pantalla completa
 - Puedes volver atrás antes de confirmar; levanta los dedos en la pantalla de origen o en un espacio vacío, suelta antes la tecla de activación o pulsa Esc para cancelar
 
@@ -82,7 +82,11 @@ Requiere macOS 14 o posterior y [Homebrew](https://brew.sh/):
 brew install --cask telungit/tap/telunkey
 ```
 
-Al abrirla por primera vez, un asistente te guía por los permisos, las teclas de activación, los atajos y los gestos. Actualiza desde la propia app o ejecuta:
+Al abrirla por primera vez, un asistente te guía por los permisos, las teclas de activación, los atajos y los gestos.
+
+Abre el Taller de acciones en el tercer paso de la configuración o desde la parte superior del panel de la barra de menús. Selecciona una app y pulsa de una a tres teclas. Por ejemplo, asigna B al navegador y prueba a mantener la tecla de activación y pulsar B. La edición gratuita admite hasta cinco apps distintas.
+
+Actualiza desde la propia app o ejecuta:
 
 ```bash
 brew upgrade --cask --greedy telungit/tap/telunkey

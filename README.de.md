@@ -47,22 +47,22 @@ Halte die Auslösetaste und wische mit den aktivierten ein, zwei oder drei Finge
 
 ## Fensterauswahl und globale Gesten
 
-Dreifinger-Wischgesten und Richtungswechsel lassen sich mit Tastenkürzeln oder Fensteraktionen belegen. Im Übungsmodus können Sie die Belegung ausprobieren.
-
-- **Mit drei Fingern halten zur Fensterauswahl (alle Apps)**
-- **Mit vier Fingern halten zur Fensterauswahl (aktuelle App)**
+Legen Sie drei Finger auf das Trackpad, um Fenster auf allen Schreibtischen und Displays zu sehen. Für die Fenster einer einzelnen App zeigen Sie auf eines davon und legen vier Finger auf.
 
 Gleiten Sie zu einem Fenster und heben Sie die Finger an, um zu wechseln. Über einer freien Fläche wird die Auswahl abgebrochen.
 
-Drücken Sie das Trackpad mit drei Fingern, um die Bildschirmübersicht zu öffnen. Klicken Sie dann auf den Zielbildschirm, um das markierte Fenster dorthin zu verschieben.
+Dreifinger-Wischgesten und Richtungswechsel lassen sich mit Tastenkürzeln oder Fensteraktionen belegen. Im Übungsmodus können Sie die Belegung ausprobieren.
 
-Bei Konflikten mit systemweiten Drei-Finger-Gesten zum Wischen, Bewegen oder Nachschlagen zeigt TelunKey nur die aktiven Optionen an, öffnet direkt die passende Seite der Systemeinstellungen und prüft bei der Rückkehr automatisch erneut, ohne selbst Systemeinstellungen zu ändern. Bis zur Lösung bleiben Drei-Finger-Wischen und langes Berühren inaktiv, während Tippen und Klicken verfügbar bleiben.
+Streichen Sie mit drei Fingern nach links und zurück oder nach rechts und zurück. Nach einer Neuinstallation senden beide Gesten ⌘R und laden die Browserseite neu.
 
-## Gedrückt halten zum Displaywechsel
+Belegt macOS eine Wisch- oder Ziehgeste mit drei Fingern, folgen Sie dem Link zu den Systemeinstellungen. TelunKey prüft beim Zurückkehren erneut. Tippen und Klicken bleiben verfügbar. Konflikte mit dem Tippen zum Nachschlagen werden separat angezeigt.
 
-Links, rechts oder oben? Langes Berühren öffnet eine Karte entsprechend Ihrer macOS-Displayanordnung; gleiten Sie zum gewünschten Display und heben Sie die Finger an, um das Fenster proportional zum nutzbaren Bereich zu verschieben.
+## Verschieben Sie das Fenster auf ein anderes Display
 
-- Halten Sie die Auslösetaste gedrückt und berühren Sie das Trackpad je nach aktivierter Geste länger mit einem, zwei oder drei Fingern
+Zeigen Sie auf das Fenster und drücken Sie das Trackpad mit drei Fingern. Sobald der Fensterrahmen aufleuchtet, lassen Sie los und klicken in der Übersicht auf das Zieldisplay. Esc bricht den Vorgang ab.
+
+Alternativ halten Sie die Auslösetaste und legen je nach Einstellung einen, zwei oder drei Finger auf das Trackpad. Gleiten Sie zum Zieldisplay und heben Sie die Finger zum Bestätigen an. Das Fenster behält seine relative Position in der verfügbaren Arbeitsfläche.
+
 - Verschiebt das Fenster auf den aktuell sichtbaren Schreibtisch des Zieldisplays; Vollbildfenster und Displays mit einer Vollbild-App sind ausgeschlossen
 - Vor dem Bestätigen jederzeit zurückgleiten; Anheben auf dem Quelldisplay oder im Leerraum, vorzeitiges Loslassen der Auslösetaste oder Esc bricht ab
 
@@ -82,7 +82,11 @@ Benötigt macOS 14 oder neuer sowie [Homebrew](https://brew.sh/):
 brew install --cask telungit/tap/telunkey
 ```
 
-Beim ersten Start führt dich ein Einrichtungsassistent durch Berechtigungen, Auslösetasten, Kürzel und Gesten. Aktualisieren kannst du direkt in der App oder mit:
+Beim ersten Start führt dich ein Einrichtungsassistent durch Berechtigungen, Auslösetasten, Kürzel und Gesten.
+
+Öffnen Sie das Aktions-Studio im dritten Einrichtungsschritt oder oben im Menüleistenfenster. Wählen Sie eine App und tippen Sie eine bis drei Tasten. Weisen Sie etwa dem Browser B zu und testen Sie die Belegung, indem Sie die Auslösetaste halten und B drücken. Die kostenlose Version unterstützt bis zu fünf verschiedene Apps.
+
+Aktualisieren kannst du direkt in der App oder mit:
 
 ```bash
 brew upgrade --cask --greedy telungit/tap/telunkey

@@ -47,22 +47,22 @@ Hold the trigger key and swipe with your enabled one-, two-, or three-finger ges
 
 ## Window selection and global gestures
 
-Assign shortcuts or window actions to three-finger swipes and return strokes. Use practice mode to preview a binding.
-
-- **Three-finger hold to select a window (all apps)**
-- **Four-finger hold to select a window (current app)**
+Rest three fingers on the trackpad to see windows across desktops and displays. Looking for one app? Point at one of its windows and rest four fingers to narrow the list.
 
 Slide to a window and lift to switch. Lift over empty space to cancel.
 
-Physically click the trackpad with three fingers to open the display map, then click a display to move the highlighted window there.
+Assign shortcuts or window actions to three-finger swipes and return strokes. Use practice mode to preview a binding.
 
-If a system three-finger swipe, drag, or Look Up gesture conflicts, TelunKey lists only the enabled items and links directly to the relevant System Settings page, rechecking automatically when you return without modifying System Settings on its own. Until resolved, three-finger swipes and touch-and-hold stay inactive while taps and clicks remain available.
+Slide three fingers left then right, or right then left. On a fresh install both gestures send ⌘R to refresh a browser page.
 
-## Hold to move between displays
+If macOS uses a three-finger swipe or drag, follow the settings link to resolve the conflict. TelunKey checks again when you return. Taps and clicks remain available. Conflicts with tap to Look Up are reported separately.
 
-Left, right, or above? Touch and hold to reveal a map that follows your macOS display arrangement, slide to the display you want, and lift to move the window while keeping its proportional placement.
+## Send this window to another display
 
-- Hold the trigger key and touch and hold with an enabled one-, two-, or three-finger gesture to open the map
+Point at the window and physically click the trackpad with three fingers. Its outline lights up. Release, then click the destination display on the map. Esc cancels.
+
+You can also hold the trigger key and rest one, two or three fingers on the trackpad, depending on your settings. Slide to the target display and lift to confirm. The window keeps its relative position in the available space.
+
 - Moves the window to the desktop currently visible on the target display; full-screen windows and displays showing a full-screen app are excluded
 - Slide back anytime before confirming; lift on the source display or empty space, release the trigger key early, or press Esc to cancel
 
@@ -82,7 +82,11 @@ Requires macOS 14 or later and [Homebrew](https://brew.sh/):
 brew install --cask telungit/tap/telunkey
 ```
 
-On first launch, a setup guide walks you through permissions, trigger keys, shortcuts, and gestures. Update from within the app, or run:
+On first launch, a setup guide walks you through permissions, trigger keys, shortcuts, and gestures.
+
+Open Action Studio in step three of setup or from the top of the menu bar panel. Select an app and type one to three keys. For example, assign B to your browser, then hold the trigger key and press B to try it. The free edition supports up to five distinct apps.
+
+Update from within the app, or run:
 
 ```bash
 brew upgrade --cask --greedy telungit/tap/telunkey

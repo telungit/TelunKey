@@ -47,22 +47,22 @@ Segure a tecla de ativação e deslize com um, dois ou três dedos habilitados p
 
 ## Seleção de janelas e gestos globais
 
-Associe atalhos ou ações de janela a deslizes e movimentos de ida e volta com três dedos. Experimente as associações no modo de prática.
-
-- **Mantenha três dedos para selecionar uma janela (todos os apps)**
-- **Mantenha quatro dedos para selecionar uma janela (app atual)**
+Mantenha três dedos no trackpad para ver janelas de todas as mesas e telas. Para ver apenas as de um app, aponte para uma de suas janelas e mantenha quatro dedos no trackpad.
 
 Deslize até uma janela e levante os dedos para a selecionar. Levante-os sobre uma área vazia para cancelar.
 
-Prima o trackpad com três dedos para abrir o mapa dos ecrãs. Clique no ecrã de destino para mover a janela realçada.
+Associe atalhos ou ações de janela a deslizes e movimentos de ida e volta com três dedos. Experimente as associações no modo de prática.
 
-Se houver conflito com o deslize, o arrasto ou a pesquisa do sistema com três dedos, o TelunKey lista apenas os itens ativos e abre diretamente a página correspondente dos Ajustes do Sistema, verificando novamente ao voltar sem alterar nada por conta própria. Até que o conflito seja resolvido, os deslizes e o toque prolongado com três dedos ficam inativos, enquanto toques e cliques continuam disponíveis.
+Deslize três dedos para a esquerda e volte para a direita, ou faça o inverso. Em uma instalação nova, ambos os gestos enviam ⌘R para recarregar a página no navegador.
 
-## Mantenha o toque para mudar de ecrã
+Se o macOS usar um gesto de deslize ou arrasto com três dedos, siga o link para o ajuste correspondente. O TelunKey verifica novamente quando você volta. Toques e cliques continuam disponíveis. Conflitos com o toque para pesquisar são indicados separadamente.
 
-À esquerda, à direita ou acima? Um toque prolongado abre um mapa fiel à disposição de telas do macOS; deslize até a tela desejada e levante os dedos para mover a janela mantendo sua proporção na área útil.
+## Envie a janela para outra tela
 
-- Mantenha premida a tecla de ativação e faça um toque prolongado com um, dois ou três dedos, consoante os gestos ativos
+Aponte para a janela e pressione o trackpad com três dedos. Quando a borda ficar realçada, solte e clique na tela de destino no mapa. Pressione Esc para cancelar.
+
+Também é possível segurar a tecla de ativação e manter um, dois ou três dedos no trackpad, conforme os gestos habilitados. Deslize até a tela desejada e levante os dedos para confirmar. A janela mantém a posição relativa na área disponível.
+
 - Move a janela para a mesa visível na tela de destino; janelas em tela cheia e telas exibindo um app em tela cheia ficam de fora
 - Você pode voltar antes de confirmar; levante os dedos na tela de origem ou num espaço vazio, solte a tecla de ativação antes ou pressione Esc para cancelar
 
@@ -82,7 +82,11 @@ Requer macOS 14 ou posterior e [Homebrew](https://brew.sh/):
 brew install --cask telungit/tap/telunkey
 ```
 
-Na primeira abertura, um assistente guia você pelas permissões, teclas de gatilho, atalhos e gestos. Atualize pelo próprio app ou execute:
+Na primeira abertura, um assistente guia você pelas permissões, teclas de gatilho, atalhos e gestos.
+
+Abra a Oficina de Ações no terceiro passo da configuração ou no topo do painel da barra de menus. Selecione um app e digite de uma a três teclas. Por exemplo, atribua B ao navegador e teste mantendo a tecla de ativação pressionada e apertando B. A edição gratuita permite associar até cinco apps diferentes.
+
+Atualize pelo próprio app ou execute:
 
 ```bash
 brew upgrade --cask --greedy telungit/tap/telunkey

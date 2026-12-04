@@ -47,22 +47,22 @@ Maintenez la touche de déclenchement et balayez avec un, deux ou trois doigts a
 
 ## Sélection de fenêtres et gestes globaux
 
-Associez des raccourcis ou des actions sur les fenêtres aux balayages et aux allers-retours à trois doigts. Essayez-les en mode entraînement.
-
-- **Maintenir trois doigts pour choisir une fenêtre (toutes les apps)**
-- **Maintenir quatre doigts pour choisir une fenêtre (app actuelle)**
+Posez trois doigts sur le trackpad pour voir les fenêtres de tous les bureaux et écrans. Pour vous limiter à une app, pointez une de ses fenêtres et posez quatre doigts.
 
 Glissez sur une fenêtre et levez les doigts pour la sélectionner. Levez-les sur une zone vide pour annuler.
 
-Enfoncez le pavé tactile avec trois doigts pour ouvrir le plan des écrans, puis cliquez sur un écran pour y déplacer la fenêtre en surbrillance.
+Associez des raccourcis ou des actions sur les fenêtres aux balayages et aux allers-retours à trois doigts. Essayez-les en mode entraînement.
 
-En cas de conflit avec le balayage, le glissement ou la définition système à trois doigts, TelunKey liste uniquement les options actives et ouvre directement la page correspondante des Réglages Système, puis revérifie automatiquement à votre retour sans jamais modifier vos réglages lui-même. Tant que le conflit persiste, les balayages et l’appui prolongé à trois doigts restent inactifs, tandis que les touchers et clics demeurent disponibles.
+Faites glisser trois doigts vers la gauche, puis vers la droite, ou inversement. À la première installation, les deux gestes envoient ⌘R pour actualiser la page du navigateur.
 
-## Appui prolongé pour changer d’écran
+Si macOS utilise le balayage ou le glissement à trois doigts, suivez le lien vers les réglages concernés. TelunKey les vérifie à votre retour. Les touchers et les clics restent disponibles. Les conflits avec le toucher pour rechercher sont signalés séparément.
 
-À gauche, à droite ou au-dessus ? Un appui prolongé révèle une carte fidèle à la disposition de vos écrans macOS ; glissez vers l’écran voulu, puis relevez les doigts pour y déplacer la fenêtre en conservant ses proportions.
+## Envoyez la fenêtre sur un autre écran
 
-- Maintenez la touche de déclenchement et faites un appui prolongé avec un, deux ou trois doigts selon les gestes activés
+Pointez la fenêtre et enfoncez le trackpad avec trois doigts. Lorsque le contour s’allume, relâchez puis cliquez sur l’écran de destination dans le plan. Échap annule l’opération.
+
+Vous pouvez aussi maintenir la touche de déclenchement et poser un, deux ou trois doigts selon vos réglages. Glissez vers l’écran cible puis levez les doigts pour confirmer. La fenêtre conserve sa position relative dans l’espace disponible.
+
 - Déplace la fenêtre vers le bureau actuellement visible sur l’écran cible ; les fenêtres en plein écran et les écrans affichant une app en plein écran sont exclus
 - Revenez en arrière à tout moment avant de confirmer ; relevez les doigts sur l’écran source ou dans le vide, relâchez la touche de déclenchement plus tôt ou appuyez sur Esc pour annuler
 
@@ -82,7 +82,11 @@ Nécessite macOS 14 ou ultérieur et [Homebrew](https://brew.sh/) :
 brew install --cask telungit/tap/telunkey
 ```
 
-Au premier lancement, un assistant vous guide pour les autorisations, les touches de déclenchement, les raccourcis et les gestes. Mettez à jour depuis l’app ou exécutez :
+Au premier lancement, un assistant vous guide pour les autorisations, les touches de déclenchement, les raccourcis et les gestes.
+
+Ouvrez le Studio d'actions à la troisième étape de la configuration ou en haut du panneau de la barre des menus. Choisissez une app et saisissez une à trois touches. Par exemple, associez B au navigateur, puis maintenez la touche de déclenchement et appuyez sur B pour essayer. La version gratuite accepte jusqu’à cinq apps distinctes.
+
+Mettez à jour depuis l’app ou exécutez :
 
 ```bash
 brew upgrade --cask --greedy telungit/tap/telunkey
