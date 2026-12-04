@@ -1,107 +1,33 @@
 <div align="center">
 
-<img src="./images/icon.png" width="112" alt="TelunKey アイコン" />
+<img src="./images/icon.png" width="72" alt="TelunKey アイコン" />
 
 # TelunKey
 
-**macOS のウインドウ切り替え · キーボードとトラックパッド**
+キーボードから Mac のアプリや特定のウインドウに切り替えられます。別のデスクトップのウインドウも選べます。
 
-トリガーキーを押したまま 1〜3 キーでアプリとウインドウへ。トラックパッドをひと払いして配置まで。
-
-[![最新リリース](https://img.shields.io/github/v/release/telungit/TelunKey?label=release)](https://github.com/telungit/TelunKey/releases/latest)
-![macOS 14+](https://img.shields.io/badge/macOS-14%2B-black?logo=apple)
-
-[telunkey.shop](https://www.telunkey.shop)
-
-[インストール](#install) · [フィードバック](#feedback)
-
-[简体中文](./README.md) | [繁體中文](./README.zh-Hant.md) | [English](./README.en.md) | 日本語 | [한국어](./README.ko.md) | [Español](./README.es.md) | [Português](./README.pt.md) | [हिन्दी](./README.hi.md) | [Русский](./README.ru.md) | [Français](./README.fr.md) | [Deutsch](./README.de.md) | [العربية](./README.ar.md)
+[デモを試す](https://www.telunkey.shop/ja#demo) · [問題を報告](https://github.com/telungit/TelunKey/issues)
 
 </div>
 
-## キーで直行
+トラックパッドでウインドウを選択し、画面を分割したり、別のディスプレイに移動したりできます。グローバルジェスチャには、よく使うショートカットやウインドウ操作を割り当てられます。
 
-トリガーキー（左右の Command、左右の Option、または Space）を押したまま、アプリに割り当てた 1〜3 個のキーを入力します。アプリが起動していなければ開き、ウインドウがひとつなら前面に表示し、複数ならセレクタを表示します。トリガーキーを押している間は割り当ての一覧を確認できます。
+## インストール
 
-<img src="./images/en/hint.png" width="100%" alt="トリガーキーを押している間に割り当てを一覧表示するヒントメニュー" />
-
-## キー配置セレクタ
-
-セレクタではウインドウのサムネイルをキーボード順（1–0、Q–P、A–L、Z–M）に並べ、1 ページに最大 36 個表示します。対応する数字や文字のキーで選択します。
-
-- スペース：最後に使ったウインドウへ
-- 別のデスクトップにあるウインドウはそのデスクトップを表示
-- [ と ] でページ送り、Esc でキャンセル、クリックでも選べます
-
-<img src="./images/en/picker.png" width="100%" alt="ウインドウセレクタ" />
-
-## トリガージェスチャー
-
-トリガーキーを押しながら、有効にした1本・2本・3本指でスワイプし、ポインタ下のウインドウを半分、4分の1、または最大化して配置します。
-
-- 上下左右：半分。斜め 4 方向：4 分の 1
-- 指を離さず上から下へ：最大化（メニューバーと Dock は残す）
-- キャンセル領域に入ればキャンセル、戻せば選び直し
-
-<p align="center"><img src="./images/en/gestures.png" width="380" alt="トリガージェスチャ設定" /></p>
-
-## ウインドウ選択とグローバルジェスチャー
-
-トラックパッドに3本の指を置いたままにすると、ほかのデスクトップやディスプレイのウインドウも表示されます。アプリを絞るには、そのウインドウにポインタを合わせて4本の指を置きます。
-
-目的のウインドウまで滑らせて指を離すと切り替わります。何もない場所で離すとキャンセルします。
-
-3 本指のスワイプや往復動作にショートカットやウインドウ操作を割り当てられます。練習モードで動作を確認できます。
-
-3本指で左から右へ、または右から左へ折り返します。新規インストール時はどちらも ⌘R に割り当てられ、ブラウザのページを再読み込みできます。
-
-3本指のスワイプやドラッグと競合する場合は、案内に従ってシステム設定を変更してください。TelunKey に戻ると再確認されます。タップとクリックは引き続き使用できます。「調べる」のタップとの競合は別途通知されます。
-
-## クリックで別のディスプレイへ
-
-移動するウインドウにポインタを合わせ、トラックパッドを3本指で押し込みます。枠が強調表示されたら指を離し、配置図で移動先をクリックします。Esc で取り消せます。
-
-トリガーキーを押したまま、有効にした1〜3本指で長押ししても配置図を開けます。移動先まで滑らせ、指を離して確定します。ウインドウは移動先の作業領域でも同じ相対位置に配置されます。
-
-- 移動先ディスプレイで現在表示中のデスクトップへ移動します。フルスクリーンウインドウや、フルスクリーンアプリを表示中のディスプレイは対象外です
-- 確定前はいつでも戻れます。元の画面や空白で指を離す、トリガーキーを先に離す、または Esc キーでキャンセルできます
-
-## 動作と設定
-
-純粋な Swift 製でサードパーティ依存なし、メニューバーに常駐します。設定は Mac 内に保存され、読み込み・書き出しが可能。インターフェイスは 12 言語に対応しています。
-
-https://github.com/user-attachments/assets/bf6afeee-3813-410c-87db-9696f364cea7
-
-<a id="install"></a>
-
-## はじめる
-
-macOS 14 以降と [Homebrew](https://brew.sh/) が必要です：
+macOS 14 以降に対応しています。[DMG をダウンロード](https://github.com/telungit/TelunKey/releases/latest/download/TelunKey.dmg)するか、[Homebrew](https://brew.sh/) でインストールします。
 
 ```bash
 brew install --cask telungit/tap/telunkey
 ```
 
-初回起動時にセットアップガイドが表示され、権限、トリガーキー、ショートカット、ジェスチャの設定を案内します。
+## ウインドウを切り替えてみる
 
-初期設定のステップ3、またはメニューバーパネルの上部から「アクション工房」を開きます。アプリを選び、1〜3個のキーを入力します。たとえばブラウザに B を割り当て、トリガーキーを押しながら B を押して試せます。無料版では最大5個のアプリを登録できます。
+TelunKey のメニューバーパネルから「アクション工房」を開き、Finder を選んで `F` を割り当てます。アプリごとに1〜3個のキーを設定できます。
 
-アップデートはアプリ内から、または次のコマンドで：
+トリガーキーを押しながら `F` を押します。Finder のウインドウが複数ある場合は、目的のサムネイルに表示されたキーを押します。
 
-```bash
-brew upgrade --cask --greedy telungit/tap/telunkey
-```
+![各ウインドウの選択キーが表示された Finder のサムネイル](./images/en/picker.png)
 
-## 権限
+---
 
-| 権限 | 用途 |
-| --- | --- |
-| アクセシビリティ（必須） | トリガーキーとジェスチャの検出、ウインドウの切り替えと配置 |
-| 画面収録（任意） | ウインドウのサムネイル。未許可でもアプリアイコンを表示し、切り替えは可能 |
-
-<a id="feedback"></a>
-
-## フィードバック
-
-- [GitHub Issues](https://github.com/telungit/TelunKey/issues)
-- [Telegram](https://t.me/telungram)
+[简体中文](./README.md) | [繁體中文](./README.zh-Hant.md) | [English](./README.en.md) | 日本語 | [한국어](./README.ko.md) | [Español](./README.es.md) | [Português](./README.pt.md) | [हिन्दी](./README.hi.md) | [Русский](./README.ru.md) | [Français](./README.fr.md) | [Deutsch](./README.de.md) | [العربية](./README.ar.md)
