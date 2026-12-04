@@ -47,12 +47,14 @@ Segure a tecla de ativação e deslize com um, dois ou três dedos habilitados p
 
 ## Seleção de janelas e gestos globais
 
-Sem tecla de ativação. Associe deslizes e movimentos de ida e volta com três dedos, bem como toques, duplos toques e cliques físicos com três ou quatro dedos a atalhos, teclas individuais, cliques do meio ou operações de janela; mantenha três dedos apoiados para escolher uma janela do app sob o cursor, ou quatro para movê-la para outra tela. As operações de janela atuam na janela fixada sob o cursor e contam com um modo de prática que apenas pré-visualiza sem executar.
+Associe atalhos ou ações de janela a deslizes e movimentos de ida e volta com três dedos. Experimente as associações no modo de prática.
 
-- **Manter dois dedos para selecionar uma janela (todas as apps)**
-- **Manter três dedos para selecionar uma janela (app atual)**
+- **Mantenha três dedos para selecionar uma janela (todos os apps)**
+- **Mantenha quatro dedos para selecionar uma janela (app atual)**
 
-O seletor com dois dedos mostra todas as janelas num só ecrã sempre que possível. Se as pré-visualizações ficarem demasiado pequenas, deslize dois dedos para percorrer apenas a lista de janelas. Ambos os gestos incluem janelas de todas as secretárias e ecrãs. Com três dedos, só aparecem as janelas da app sob o ponteiro. As janelas que receberam o foco mais recentemente aparecem primeiro. Um pequeno ponto acompanha o movimento dos dedos. Deslize até um cartão, faça uma pausa e levante os dedos. Ao percorrer a lista, clique com o botão direito em qualquer ponto para fechar o seletor e continuar na janela atual. Pode desativar a seleção com dois dedos nas definições dos gestos globais. A deslocação e o zoom com dois dedos continuam a funcionar como habitualmente. Os dois seletores usam a mesma duração de toque. Se a lista de janelas ainda estiver a carregar, o painel mostra um indicador.
+Deslize até uma janela e levante os dedos para a selecionar. Levante-os sobre uma área vazia para cancelar.
+
+Prima o trackpad com três dedos para abrir o mapa dos ecrãs. Clique no ecrã de destino para mover a janela realçada.
 
 Se houver conflito com o deslize, o arrasto ou a pesquisa do sistema com três dedos, o TelunKey lista apenas os itens ativos e abre diretamente a página correspondente dos Ajustes do Sistema, verificando novamente ao voltar sem alterar nada por conta própria. Até que o conflito seja resolvido, os deslizes e o toque prolongado com três dedos ficam inativos, enquanto toques e cliques continuam disponíveis.
 
@@ -60,7 +62,7 @@ Se houver conflito com o deslize, o arrasto ou a pesquisa do sistema com três d
 
 À esquerda, à direita ou acima? Um toque prolongado abre um mapa fiel à disposição de telas do macOS; deslize até a tela desejada e levante os dedos para mover a janela mantendo sua proporção na área útil.
 
-- Mantenha quatro dedos apoiados para escolher a tela (os deslizes comuns de quatro dedos continuam no macOS); você também pode segurar a tecla de ativação e usar o gesto habilitado de um a três dedos
+- Mantenha premida a tecla de ativação e faça um toque prolongado com um, dois ou três dedos, consoante os gestos ativos
 - Move a janela para a mesa visível na tela de destino; janelas em tela cheia e telas exibindo um app em tela cheia ficam de fora
 - Você pode voltar antes de confirmar; levante os dedos na tela de origem ou num espaço vazio, solte a tecla de ativação antes ou pressione Esc para cancelar
 

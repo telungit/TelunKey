@@ -47,12 +47,14 @@ Halte die Auslösetaste und wische mit den aktivierten ein, zwei oder drei Finge
 
 ## Fensterauswahl und globale Gesten
 
-Ohne Auslösetaste. Drei-Finger-Wisch- und Umkehrgesten sowie Tippen, Doppeltippen und physische Klicks mit drei oder vier Fingern lassen sich mit Tastenkürzeln, Einzeltasten, Mittelklicks oder Fensteraktionen belegen; mit drei Fingern halten öffnet die Fensterauswahl der App unter dem Zeiger, mit vier Fingern halten verschiebt das Fenster auf ein anderes Display. Fensteraktionen wirken auf das unter dem Zeiger fixierte Fenster, ergänzt durch einen Übungsmodus zur Vorschau ohne Ausführung.
+Dreifinger-Wischgesten und Richtungswechsel lassen sich mit Tastenkürzeln oder Fensteraktionen belegen. Im Übungsmodus können Sie die Belegung ausprobieren.
 
-- **Mit zwei Fingern halten und Fenster wählen (alle Apps)**
-- **Mit drei Fingern halten und Fenster wählen (aktuelle App)**
+- **Mit drei Fingern halten zur Fensterauswahl (alle Apps)**
+- **Mit vier Fingern halten zur Fensterauswahl (aktuelle App)**
 
-Die Auswahl mit zwei Fingern zeigt möglichst alle Fenster auf einmal. Würden die Vorschauen zu klein, scrollst du mit zwei Fingern nur durch die Fensterliste. Beide Gesten zeigen Fenster aller Schreibtische und Displays. Mit drei Fingern erscheinen nur Fenster der App unter dem Zeiger. Zuletzt fokussierte Fenster stehen vorn. Ein kleiner Punkt folgt der Fingerbewegung. Zum Wechseln auf eine Karte gleiten, kurz innehalten und die Finger abheben. Beim Durchblättern schließt ein Rechtsklick die Auswahl. Das aktuelle Fenster bleibt aktiv. Die Fensterauswahl mit zwei Fingern lässt sich unter „Globale Gesten“ einzeln ausschalten. Scrollen und Zoomen mit zwei Fingern funktionieren wie gewohnt. Für beide Gesten gilt dieselbe Haltedauer. Wird die Fensterliste noch geladen, erscheint im Auswahlfenster eine Ladeanzeige.
+Gleiten Sie zu einem Fenster und heben Sie die Finger an, um zu wechseln. Über einer freien Fläche wird die Auswahl abgebrochen.
+
+Drücken Sie das Trackpad mit drei Fingern, um die Bildschirmübersicht zu öffnen. Klicken Sie dann auf den Zielbildschirm, um das markierte Fenster dorthin zu verschieben.
 
 Bei Konflikten mit systemweiten Drei-Finger-Gesten zum Wischen, Bewegen oder Nachschlagen zeigt TelunKey nur die aktiven Optionen an, öffnet direkt die passende Seite der Systemeinstellungen und prüft bei der Rückkehr automatisch erneut, ohne selbst Systemeinstellungen zu ändern. Bis zur Lösung bleiben Drei-Finger-Wischen und langes Berühren inaktiv, während Tippen und Klicken verfügbar bleiben.
 
@@ -60,7 +62,7 @@ Bei Konflikten mit systemweiten Drei-Finger-Gesten zum Wischen, Bewegen oder Nac
 
 Links, rechts oder oben? Langes Berühren öffnet eine Karte entsprechend Ihrer macOS-Displayanordnung; gleiten Sie zum gewünschten Display und heben Sie die Finger an, um das Fenster proportional zum nutzbaren Bereich zu verschieben.
 
-- Mit vier Fingern lang berühren, um ein Display zu wählen (normales Vier-Finger-Wischen bleibt bei macOS); alternativ die Auslösetaste halten und die aktivierte Geste mit einem bis drei Fingern verwenden
+- Halten Sie die Auslösetaste gedrückt und berühren Sie das Trackpad je nach aktivierter Geste länger mit einem, zwei oder drei Fingern
 - Verschiebt das Fenster auf den aktuell sichtbaren Schreibtisch des Zieldisplays; Vollbildfenster und Displays mit einer Vollbild-App sind ausgeschlossen
 - Vor dem Bestätigen jederzeit zurückgleiten; Anheben auf dem Quelldisplay oder im Leerraum, vorzeitiges Loslassen der Auslösetaste oder Esc bricht ab
 

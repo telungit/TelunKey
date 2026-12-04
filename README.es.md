@@ -47,12 +47,14 @@ Mantén la tecla de activación y desliza con uno, dos o tres dedos habilitados 
 
 ## Selección de ventanas y gestos globales
 
-Sin tecla de activación. Asigna deslizamientos y recorridos de ida y vuelta con tres dedos, además de toques, dobles toques y clics físicos con tres o cuatro dedos a atajos, teclas individuales, clics centrales u operaciones de ventana; mantén tres dedos para elegir una ventana de la app bajo el puntero, o cuatro para moverla a otra pantalla. Las operaciones de ventana actúan sobre la ventana fijada bajo el puntero e incluyen un modo de práctica que previsualiza sin ejecutar.
+Asigna atajos o acciones de ventana a los deslizamientos y movimientos de ida y vuelta con tres dedos. Pruébalos en el modo de práctica.
 
-- **Mantener dos dedos para elegir ventana (todas las apps)**
-- **Mantener tres dedos para elegir ventana (app actual)**
+- **Mantén tres dedos para elegir una ventana (todas las apps)**
+- **Mantén cuatro dedos para elegir una ventana (app actual)**
 
-El selector con dos dedos muestra todas las ventanas en una sola pantalla si caben. Si las vistas previas quedarían demasiado pequeñas, desliza dos dedos para desplazar solo la lista de ventanas. Ambos gestos incluyen ventanas de todos los escritorios y pantallas. Con tres dedos solo ves las de la app bajo el puntero. Las ventanas que tuvieron el foco más recientemente aparecen primero. Un punto sigue el movimiento de tus dedos. Desliza hasta una tarjeta, haz una pausa y levanta los dedos. Mientras exploras, haz clic derecho en cualquier lugar para cerrar el selector y seguir en la ventana actual. Puedes desactivar la selección con dos dedos en Gestos globales. El desplazamiento y el zoom con dos dedos funcionan como siempre. Ambos selectores usan la misma duración de pulsación. Si aún se está cargando la lista de ventanas, el panel muestra un indicador.
+Desliza hasta una ventana y levanta los dedos para cambiar a ella. Levántalos sobre un espacio vacío para cancelar.
+
+Presiona el trackpad con tres dedos para abrir el mapa de pantallas y haz clic en la pantalla de destino para mover allí la ventana resaltada.
 
 Si hay conflicto con el deslizamiento, el arrastre o la consulta del sistema con tres dedos, TelunKey muestra solo las opciones activas y abre directamente la página correspondiente de Ajustes del Sistema, volviendo a comprobar al regresar sin modificar nada por su cuenta. Mientras persista el conflicto, los deslizamientos y la pulsación prolongada con tres dedos quedan inactivos, pero los toques y clics siguen disponibles.
 
@@ -60,7 +62,7 @@ Si hay conflicto con el deslizamiento, el arrastre o la consulta del sistema con
 
 ¿A la izquierda, derecha o arriba? Mantén pulsado para abrir un mapa fiel a la disposición de pantallas de macOS, desliza hacia la pantalla deseada y levanta los dedos para mover la ventana conservando su proporción.
 
-- Mantén pulsados cuatro dedos para elegir pantalla (los deslizamientos normales de cuatro dedos siguen en macOS); también puedes mantener la tecla de activación y usar el gesto habilitado de uno a tres dedos
+- Mantén pulsada la tecla de activación y mantén el contacto con uno, dos o tres dedos según los gestos habilitados
 - Mueve la ventana al escritorio visible en la pantalla de destino; se excluyen las ventanas a pantalla completa y las pantallas con una app a pantalla completa
 - Puedes volver atrás antes de confirmar; levanta los dedos en la pantalla de origen o en un espacio vacío, suelta antes la tecla de activación o pulsa Esc para cancelar
 
