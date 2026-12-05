@@ -12,9 +12,9 @@ macOS 視窗切換 · 鍵盤與觸控式軌跡板
 
 ## 功能示範
 
-- **[按鍵直達](https://www.telunkey.shop/zh-hant#demo)** — 為常用 App 綁定按鍵，直接開啟 App 或切換到它的視窗。
+- **[按鍵直達](https://www.telunkey.shop/zh-hant#demo)** — 按住觸發鍵，依序輸入 1–3 個字元，直達 App 或視窗。
 - **[長觸選窗](https://www.telunkey.shop/zh-hant#feature-global)** — 長觸觸控式軌跡板，從所有 App 或指標下的 App 中選取目標視窗。
-- **[跨螢幕移窗](https://www.telunkey.shop/zh-hant#feature-display)** — 在顯示器地圖上選取螢幕，將指標下的視窗移過去。
+- **[跨螢幕移窗](https://www.telunkey.shop/zh-hant#feature-display)** — 在視窗上以三指按下觸控式軌跡板，放開後點選目標螢幕。
 
 ## 安裝
 

@@ -12,9 +12,9 @@ Troca de janelas no macOS · Teclado e trackpad
 
 ## Demonstrações
 
-- **[Acesso pelo teclado](https://www.telunkey.shop/pt#demo)** — Atribua teclas a um app para abri-lo ou ir direto a uma das janelas dele.
+- **[Acesso pelo teclado](https://www.telunkey.shop/pt#demo)** — Mantenha a tecla de ativação pressionada e digite de 1 a 3 caracteres em sequência para ir direto a um app ou a uma janela.
 - **[Seleção por toque prolongado](https://www.telunkey.shop/pt#feature-global)** — Mantenha os dedos no trackpad para escolher uma janela de qualquer app ou apenas do app sob o ponteiro.
-- **[Mover entre telas](https://www.telunkey.shop/pt#feature-display)** — Escolha uma tela no mapa para mover até ela a janela sob o ponteiro.
+- **[Mover entre telas](https://www.telunkey.shop/pt#feature-display)** — Aponte para a janela e pressione o trackpad com três dedos. Solte e clique na tela de destino.
 
 ## Instalação
 

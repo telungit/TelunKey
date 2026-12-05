@@ -12,9 +12,9 @@ Changement de fenêtre pour macOS · Clavier et trackpad
 
 ## Démos des fonctionnalités
 
-- **[Accès au clavier](https://www.telunkey.shop/fr#demo)** — Associez des touches à une app pour l’ouvrir ou accéder directement à l’une de ses fenêtres.
+- **[Accès au clavier](https://www.telunkey.shop/fr#demo)** — Maintenez la touche de déclenchement enfoncée et tapez une suite de 1 à 3 caractères pour accéder directement à une app ou à une fenêtre.
 - **[Sélection par toucher prolongé](https://www.telunkey.shop/fr#feature-global)** — Gardez les doigts sur le trackpad pour choisir une fenêtre parmi toutes les apps ou uniquement celles de l’app sous le pointeur.
-- **[Déplacement entre écrans](https://www.telunkey.shop/fr#feature-display)** — Choisissez un écran sur le plan pour y déplacer la fenêtre sous le pointeur.
+- **[Déplacement entre écrans](https://www.telunkey.shop/fr#feature-display)** — Pointez la fenêtre et enfoncez le trackpad avec trois doigts. Relâchez, puis cliquez sur l’écran de destination.
 
 ## Installation
 

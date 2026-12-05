@@ -12,9 +12,9 @@ Cambio de ventanas para macOS · Teclado y trackpad
 
 ## Demos de las funciones
 
-- **[Acceso por teclado](https://www.telunkey.shop/es#demo)** — Asigna teclas a una app para abrirla o cambiar directamente a una de sus ventanas.
+- **[Acceso por teclado](https://www.telunkey.shop/es#demo)** — Mantén pulsada la tecla de activación y escribe de 1 a 3 caracteres en secuencia para ir directamente a una app o una ventana.
 - **[Selección por toque prolongado](https://www.telunkey.shop/es#feature-global)** — Mantén los dedos sobre el trackpad para elegir una ventana de cualquier app o solo de la que está bajo el puntero.
-- **[Mover entre pantallas](https://www.telunkey.shop/es#feature-display)** — Elige una pantalla en el mapa para enviar allí la ventana que está bajo el puntero.
+- **[Mover entre pantallas](https://www.telunkey.shop/es#feature-display)** — Apunta a una ventana y presiona el trackpad con tres dedos. Suelta y haz clic en la pantalla de destino.
 
 ## Instalación
 

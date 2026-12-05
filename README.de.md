@@ -12,9 +12,9 @@ Fensterwechsel für macOS · Tastatur und Trackpad
 
 ## Funktionen ausprobieren
 
-- **[Zugriff per Tastatur](https://www.telunkey.shop/de#demo)** — Belegen Sie eine App mit Tasten, um sie zu öffnen oder direkt zu einem ihrer Fenster zu wechseln.
+- **[Zugriff per Tastatur](https://www.telunkey.shop/de#demo)** — Halten Sie die Auslösetaste gedrückt und tippen Sie 1–3 Zeichen nacheinander, um direkt zu einer App oder einem Fenster zu wechseln.
 - **[Fenster durch Berühren auswählen](https://www.telunkey.shop/de#feature-global)** — Lassen Sie die Finger auf dem Trackpad liegen und wählen Sie ein Fenster aus allen Apps oder nur aus der App unter dem Zeiger.
-- **[Fenster auf ein anderes Display bewegen](https://www.telunkey.shop/de#feature-display)** — Wählen Sie ein Display in der Übersicht, um das Fenster unter dem Zeiger dorthin zu verschieben.
+- **[Fenster auf ein anderes Display bewegen](https://www.telunkey.shop/de#feature-display)** — Zeigen Sie auf das Fenster und drücken Sie mit drei Fingern auf das Trackpad. Lassen Sie los und klicken Sie auf das Zieldisplay.
 
 ## Installation
 

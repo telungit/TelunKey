@@ -12,9 +12,9 @@ macOS 윈도우 전환 · 키보드와 트랙패드
 
 ## 기능 데모
 
-- **[키로 바로 이동](https://www.telunkey.shop/ko#demo)** — 자주 쓰는 앱에 키를 지정해 앱을 열거나 원하는 창으로 바로 전환하세요.
+- **[키로 바로 이동](https://www.telunkey.shop/ko#demo)** — 트리거 키를 누른 채 1~3자를 차례로 입력하면 앱이나 창으로 바로 이동합니다.
 - **[길게 터치해 창 선택](https://www.telunkey.shop/ko#feature-global)** — 트랙패드를 길게 터치하면 모든 앱 또는 포인터 아래 앱의 창 중에서 선택할 수 있습니다.
-- **[디스플레이 간 이동](https://www.telunkey.shop/ko#feature-display)** — 지도에서 디스플레이를 선택하면 포인터 아래의 창이 해당 화면으로 이동합니다.
+- **[디스플레이 간 이동](https://www.telunkey.shop/ko#feature-display)** — 창에 포인터를 놓고 트랙패드를 세 손가락으로 누르세요. 손을 뗀 뒤 대상 화면을 클릭하세요.
 
 ## 설치
 

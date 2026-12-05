@@ -12,9 +12,9 @@ macOS 窗口切换 · 键盘与触控板
 
 ## 功能演示
 
-- **[按键直达](https://www.telunkey.shop/zh#demo)** — 给常用应用绑定按键，直接打开应用或切到它的窗口。
+- **[按键直达](https://www.telunkey.shop/zh#demo)** — 按住触发键，依次输入 1–3 个字符，直达应用或窗口。
 - **[长触选窗](https://www.telunkey.shop/zh#feature-global)** — 长触触控板，从所有应用或指针下的应用中选出目标窗口。
-- **[跨屏移窗](https://www.telunkey.shop/zh#feature-display)** — 在显示器地图上选一块屏幕，把当前指针下的窗口移过去。
+- **[跨屏移窗](https://www.telunkey.shop/zh#feature-display)** — 在窗口上三指按下触控板，松手后点选目标屏。
 
 ## 安装
 

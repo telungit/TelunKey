@@ -12,9 +12,9 @@ Window switching for macOS · Keys and trackpad
 
 ## Feature demos
 
-- **[Keyboard shortcuts](https://www.telunkey.shop/en#demo)** — Assign keys to an app to open it or switch straight to one of its windows.
+- **[Keyboard shortcuts](https://www.telunkey.shop/en#demo)** — Hold the trigger key and type a sequence of 1–3 characters to jump straight to an app or window.
 - **[Touch and hold](https://www.telunkey.shop/en#feature-global)** — Rest your fingers on the trackpad to choose a window from all apps or just the app under the pointer.
-- **[Move between displays](https://www.telunkey.shop/en#feature-display)** — Choose a display on the map to move the window under the pointer there.
+- **[Move between displays](https://www.telunkey.shop/en#feature-display)** — Point at a window and click the trackpad with three fingers. Release, then click the target display.
 
 ## Install
 
