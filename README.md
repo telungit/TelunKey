@@ -21,7 +21,7 @@ macOS 窗口切换 · 键盘与触控板
 需要 macOS 14 或更高版本，使用 [Homebrew](https://brew.sh/) 安装。
 
 ```bash
-brew install --cask telungit/tap/telunkey
+brew install --cask telungit/tap/telunkey && open -a TelunKey
 ```
 
 ## 试一次窗口切换

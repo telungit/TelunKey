@@ -21,7 +21,7 @@ Changement de fenêtre pour macOS · Clavier et trackpad
 Nécessite macOS 14 ou une version ultérieure. Installez TelunKey avec [Homebrew](https://brew.sh/).
 
 ```bash
-brew install --cask telungit/tap/telunkey
+brew install --cask telungit/tap/telunkey && open -a TelunKey
 ```
 
 ## Essayez de changer de fenêtre

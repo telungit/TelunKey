@@ -21,7 +21,7 @@ Troca de janelas no macOS · Teclado e trackpad
 Requer macOS 14 ou posterior. Instale com o [Homebrew](https://brew.sh/).
 
 ```bash
-brew install --cask telungit/tap/telunkey
+brew install --cask telungit/tap/telunkey && open -a TelunKey
 ```
 
 ## Experimente trocar de janela

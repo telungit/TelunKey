@@ -21,7 +21,7 @@ macOS के लिए विंडो स्विचिंग · कीबो�
 macOS 14 या बाद का संस्करण चाहिए। [Homebrew](https://brew.sh/) से इंस्टॉल करें।
 
 ```bash
-brew install --cask telungit/tap/telunkey
+brew install --cask telungit/tap/telunkey && open -a TelunKey
 ```
 
 ## विंडो बदलकर देखें

@@ -25,7 +25,7 @@
 </div>
 
 ```bash
-brew install --cask telungit/tap/telunkey
+brew install --cask telungit/tap/telunkey && open -a TelunKey
 ```
 
 <div dir="rtl">

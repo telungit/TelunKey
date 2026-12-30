@@ -21,7 +21,7 @@ macOS のウインドウ切り替え · キーボードとトラックパッド
 macOS 14 以降に対応しています。[Homebrew](https://brew.sh/) でインストールします。
 
 ```bash
-brew install --cask telungit/tap/telunkey
+brew install --cask telungit/tap/telunkey && open -a TelunKey
 ```
 
 ## ウインドウを切り替えてみる

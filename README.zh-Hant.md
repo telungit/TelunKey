@@ -21,7 +21,7 @@ macOS 視窗切換 · 鍵盤與觸控式軌跡板
 需要 macOS 14 或以上版本，使用 [Homebrew](https://brew.sh/) 安裝。
 
 ```bash
-brew install --cask telungit/tap/telunkey
+brew install --cask telungit/tap/telunkey && open -a TelunKey
 ```
 
 ## 試著切換視窗

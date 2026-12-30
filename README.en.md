@@ -21,7 +21,7 @@ Window switching for macOS · Keys and trackpad
 Requires macOS 14 or later. Install with [Homebrew](https://brew.sh/).
 
 ```bash
-brew install --cask telungit/tap/telunkey
+brew install --cask telungit/tap/telunkey && open -a TelunKey
 ```
 
 ## Try switching windows

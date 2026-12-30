@@ -21,7 +21,7 @@ macOS 윈도우 전환 · 키보드와 트랙패드
 macOS 14 이상이 필요합니다. [Homebrew](https://brew.sh/)로 설치하세요.
 
 ```bash
-brew install --cask telungit/tap/telunkey
+brew install --cask telungit/tap/telunkey && open -a TelunKey
 ```
 
 ## 창 전환해 보기

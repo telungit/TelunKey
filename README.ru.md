@@ -21,7 +21,7 @@
 Требуется macOS 14 или новее. Установите TelunKey с помощью [Homebrew](https://brew.sh/).
 
 ```bash
-brew install --cask telungit/tap/telunkey
+brew install --cask telungit/tap/telunkey && open -a TelunKey
 ```
 
 ## Попробуйте переключить окно
