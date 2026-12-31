@@ -1,5 +1,7 @@
 <div align="center">
 
+[简体中文](./README.md) | [繁體中文](./README.zh-Hant.md) | [English](./README.en.md) | [日本語](./README.ja.md) | [한국어](./README.ko.md) | [Español](./README.es.md) | [Português](./README.pt.md) | [हिन्दी](./README.hi.md) | Русский | [Français](./README.fr.md) | [Deutsch](./README.de.md) | [العربية](./README.ar.md)
+
 <img src="./images/icon.png" width="72" alt="Значок TelunKey" />
 
 # TelunKey
@@ -13,7 +15,7 @@
 ## Демонстрации функций
 
 - **[Переход с клавиатуры](https://www.telunkey.shop/ru#demo)** — Удерживая клавишу активации, введите от 1 до 3 символов по порядку, чтобы сразу перейти к приложению или окну.
-- **[Выбор окна долгим касанием](https://www.telunkey.shop/ru#feature-global)** — Удерживайте пальцы на трекпаде, чтобы выбрать окно среди всех приложений или только среди окон приложения под указателем.
+- **[Выбор окна долгим касанием](https://www.telunkey.shop/ru#feature-global)** — Удерживайте три пальца на трекпаде: проведите в сторону к приложению, вверх или вниз к окну и отпустите для переключения или запуска.
 - **[Перенос между дисплеями](https://www.telunkey.shop/ru#feature-display)** — Наведите указатель на окно и нажмите на трекпад тремя пальцами. Отпустите и щёлкните по нужному дисплею.
 
 ## Установка
@@ -39,7 +41,3 @@ https://github.com/user-attachments/assets/bf6afeee-3813-410c-87db-9696f364cea7
 ![Миниатюры окон Finder с клавишами выбора](./images/en/picker.png)
 
 <p align="center"><img src="./images/en/gestures.png" width="380" alt="Настройки триггерных жестов" /></p>
-
----
-
-[简体中文](./README.md) | [繁體中文](./README.zh-Hant.md) | [English](./README.en.md) | [日本語](./README.ja.md) | [한국어](./README.ko.md) | [Español](./README.es.md) | [Português](./README.pt.md) | [हिन्दी](./README.hi.md) | Русский | [Français](./README.fr.md) | [Deutsch](./README.de.md) | [العربية](./README.ar.md)

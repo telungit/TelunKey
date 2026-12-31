@@ -1,5 +1,7 @@
 <div align="center">
 
+[简体中文](./README.md) | [繁體中文](./README.zh-Hant.md) | English | [日本語](./README.ja.md) | [한국어](./README.ko.md) | [Español](./README.es.md) | [Português](./README.pt.md) | [हिन्दी](./README.hi.md) | [Русский](./README.ru.md) | [Français](./README.fr.md) | [Deutsch](./README.de.md) | [العربية](./README.ar.md)
+
 <img src="./images/icon.png" width="72" alt="TelunKey icon" />
 
 # TelunKey
@@ -13,7 +15,7 @@ Window switching for macOS · Keys and trackpad
 ## Feature demos
 
 - **[Keyboard shortcuts](https://www.telunkey.shop/en#demo)** — Hold the trigger key and type a sequence of 1–3 characters to jump straight to an app or window.
-- **[Touch and hold](https://www.telunkey.shop/en#feature-global)** — Rest your fingers on the trackpad to choose a window from all apps or just the app under the pointer.
+- **[Touch and hold](https://www.telunkey.shop/en#feature-global)** — Rest three fingers on the trackpad: slide across apps, move up or down to a window, and lift to switch or launch.
 - **[Move between displays](https://www.telunkey.shop/en#feature-display)** — Point at a window and click the trackpad with three fingers. Release, then click the target display.
 
 ## Install
@@ -39,7 +41,3 @@ https://github.com/user-attachments/assets/bf6afeee-3813-410c-87db-9696f364cea7
 ![Finder window thumbnails with a selection key on each one](./images/en/picker.png)
 
 <p align="center"><img src="./images/en/gestures.png" width="380" alt="Trigger gesture settings" /></p>
-
----
-
-[简体中文](./README.md) | [繁體中文](./README.zh-Hant.md) | English | [日本語](./README.ja.md) | [한국어](./README.ko.md) | [Español](./README.es.md) | [Português](./README.pt.md) | [हिन्दी](./README.hi.md) | [Русский](./README.ru.md) | [Français](./README.fr.md) | [Deutsch](./README.de.md) | [العربية](./README.ar.md)

@@ -1,5 +1,7 @@
 <div align="center">
 
+[简体中文](./README.md) | [繁體中文](./README.zh-Hant.md) | [English](./README.en.md) | [日本語](./README.ja.md) | [한국어](./README.ko.md) | Español | [Português](./README.pt.md) | [हिन्दी](./README.hi.md) | [Русский](./README.ru.md) | [Français](./README.fr.md) | [Deutsch](./README.de.md) | [العربية](./README.ar.md)
+
 <img src="./images/icon.png" width="72" alt="Icono de TelunKey" />
 
 # TelunKey
@@ -13,7 +15,7 @@ Cambio de ventanas para macOS · Teclado y trackpad
 ## Demos de las funciones
 
 - **[Acceso por teclado](https://www.telunkey.shop/es#demo)** — Mantén pulsada la tecla de activación y escribe de 1 a 3 caracteres en secuencia para ir directamente a una app o una ventana.
-- **[Selección por toque prolongado](https://www.telunkey.shop/es#feature-global)** — Mantén los dedos sobre el trackpad para elegir una ventana de cualquier app o solo de la que está bajo el puntero.
+- **[Selección por toque prolongado](https://www.telunkey.shop/es#feature-global)** — Mantén tres dedos sobre el trackpad: desliza a los lados para elegir app, arriba o abajo para elegir ventana, y levanta los dedos para cambiar o abrirla.
 - **[Mover entre pantallas](https://www.telunkey.shop/es#feature-display)** — Apunta a una ventana y presiona el trackpad con tres dedos. Suelta y haz clic en la pantalla de destino.
 
 ## Instalación
@@ -39,7 +41,3 @@ https://github.com/user-attachments/assets/bf6afeee-3813-410c-87db-9696f364cea7
 ![Miniaturas de ventanas de Finder con sus teclas de selección](./images/en/picker.png)
 
 <p align="center"><img src="./images/en/gestures.png" width="380" alt="Ajustes de gestos de activación" /></p>
-
----
-
-[简体中文](./README.md) | [繁體中文](./README.zh-Hant.md) | [English](./README.en.md) | [日本語](./README.ja.md) | [한국어](./README.ko.md) | Español | [Português](./README.pt.md) | [हिन्दी](./README.hi.md) | [Русский](./README.ru.md) | [Français](./README.fr.md) | [Deutsch](./README.de.md) | [العربية](./README.ar.md)

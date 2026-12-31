@@ -1,3 +1,9 @@
+<div align="center" dir="ltr">
+
+[简体中文](./README.md) | [繁體中文](./README.zh-Hant.md) | [English](./README.en.md) | [日本語](./README.ja.md) | [한국어](./README.ko.md) | [Español](./README.es.md) | [Português](./README.pt.md) | [हिन्दी](./README.hi.md) | [Русский](./README.ru.md) | [Français](./README.fr.md) | [Deutsch](./README.de.md) | العربية
+
+</div>
+
 <div align="center" dir="rtl">
 
 <img src="./images/icon.png" width="72" alt="أيقونة TelunKey" />
@@ -15,7 +21,7 @@
 ## عروض الميزات
 
 - **[الوصول بلوحة المفاتيح](https://www.telunkey.shop/ar#demo)** — أبقِ مفتاح التفعيل مضغوطًا واكتب من حرف واحد إلى ثلاثة أحرف بالترتيب للانتقال مباشرةً إلى تطبيق أو نافذة.
-- **[اختيار نافذة باللمس المطوّل](https://www.telunkey.shop/ar#feature-global)** — أبقِ أصابعك على لوحة التعقب لتختار نافذة من جميع التطبيقات أو من التطبيق تحت المؤشر وحده.
+- **[اختيار نافذة باللمس المطوّل](https://www.telunkey.shop/ar#feature-global)** — ضع ثلاثة أصابع على لوحة التعقب: اسحب أفقياً لاختيار التطبيق، ولأعلى أو لأسفل لاختيار النافذة، ثم ارفع أصابعك للتبديل أو التشغيل.
 - **[نقل نافذة بين الشاشات](https://www.telunkey.shop/ar#feature-display)** — وجّه المؤشر إلى النافذة واضغط على لوحة التعقب بثلاثة أصابع. ارفع أصابعك ثم انقر على الشاشة المطلوبة.
 
 ## التثبيت
@@ -47,7 +53,3 @@ https://github.com/user-attachments/assets/bf6afeee-3813-410c-87db-9696f364cea7
 <p align="center"><img src="./images/en/gestures.png" width="380" alt="إعدادات إيماءات التشغيل" /></p>
 
 </div>
-
----
-
-[简体中文](./README.md) | [繁體中文](./README.zh-Hant.md) | [English](./README.en.md) | [日本語](./README.ja.md) | [한국어](./README.ko.md) | [Español](./README.es.md) | [Português](./README.pt.md) | [हिन्दी](./README.hi.md) | [Русский](./README.ru.md) | [Français](./README.fr.md) | [Deutsch](./README.de.md) | العربية

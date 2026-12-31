@@ -1,5 +1,7 @@
 <div align="center">
 
+简体中文 | [繁體中文](./README.zh-Hant.md) | [English](./README.en.md) | [日本語](./README.ja.md) | [한국어](./README.ko.md) | [Español](./README.es.md) | [Português](./README.pt.md) | [हिन्दी](./README.hi.md) | [Русский](./README.ru.md) | [Français](./README.fr.md) | [Deutsch](./README.de.md) | [العربية](./README.ar.md)
+
 <img src="./images/icon.png" width="72" alt="TelunKey 图标" />
 
 # TelunKey
@@ -13,7 +15,7 @@ macOS 窗口切换 · 键盘与触控板
 ## 功能演示
 
 - **[按键直达](https://www.telunkey.shop/zh#demo)** — 按住触发键，依次输入 1–3 个字符，直达应用或窗口。
-- **[长触选窗](https://www.telunkey.shop/zh#feature-global)** — 长触触控板，从所有应用或指针下的应用中选出目标窗口。
+- **[长触选窗](https://www.telunkey.shop/zh#feature-global)** — 三指长触触控板，横向选应用、上下选窗口，松手即可切换或打开。
 - **[跨屏移窗](https://www.telunkey.shop/zh#feature-display)** — 在窗口上三指按下触控板，松手后点选目标屏。
 
 ## 安装
@@ -39,7 +41,3 @@ https://github.com/user-attachments/assets/bf6afeee-3813-410c-87db-9696f364cea7
 ![Finder 的窗口缩略图，每扇窗口都标有对应按键](./images/zh/picker.png)
 
 <p align="center"><img src="./images/zh/gestures.png" width="380" alt="触发手势设置页" /></p>
-
----
-
-简体中文 | [繁體中文](./README.zh-Hant.md) | [English](./README.en.md) | [日本語](./README.ja.md) | [한국어](./README.ko.md) | [Español](./README.es.md) | [Português](./README.pt.md) | [हिन्दी](./README.hi.md) | [Русский](./README.ru.md) | [Français](./README.fr.md) | [Deutsch](./README.de.md) | [العربية](./README.ar.md)
